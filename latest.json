@@ -1,10 +1,10 @@
 {
-  "version": "1.22.0",
-  "versionCode": 53,
-  "apkName": "MyRP-v1.22.0.apk",
-  "apkUrl": "https://cg.chenyifei.xyz/myrp/MyRP-v1.22.0.apk",
-  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.22.0/MyRP-v1.22.0.apk",
-  "sha256": "040415d7e4f4be3faaf78f2b753004e555996c3a49fc9d6f3a9bfa5ec0d157eb",
-  "size": 5113963,
-  "notes": "1. 「预设管理」新增轻量「传/下预设」共享入口：支持浏览搜索他人分享的预设，点开先查看完整正文再决定一键导入或下载，也支持上传分享并随时删除自己的预设（自动拦截疑似密钥）；\n2. 修复世界书/预设/正则搜索始终显示共 5 条及搜索为 0/5 的问题：精准统计真实条目并随增删同步，支持同时检索标题、触发关键词与正文内容；\n3. 新增「隐藏顶部状态栏」可选开关（主题与字体、设置→字体与显示同步可切，全屏按钮同步隐藏状态栏），并加强手机长连接防断连重连与老机型剪贴板复制兜底。"
+  "version": "1.23.0",
+  "versionCode": 54,
+  "apkName": "MyRP-v1.23.0.apk",
+  "apkUrl": "https://cg.chenyifei.xyz/myrp/MyRP-v1.23.0.apk",
+  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.23.0/MyRP-v1.23.0.apk",
+  "sha256": "06b810bd73c4608c82a31694f1b56716dae5d0244ffdb20f49a7b8ed13d01a31",
+  "size": 5150501,
+  "notes": "1. 内置原生 H3 视频工作室：在应用内填写 H3 接口地址与个人卡密即可手机本地直连生视频，无需自建中转代理；\n2. 多段对话智能分镜提炼：支持单段/划选、最近 2/4/6/10 轮及自选楼层区间总结提炼成一条连贯中文视频脚本，支持还原策略、视角、有声/无声、画风与自定义分镜模型；\n3. 四大入口 + 挂后台保活成片：支持侧边栏「H3 视频」实时进行中角标、配图左下角「动起来」、消息视频按钮、划选文字「拍这段」及随文高光分镜卡；提交后关闭弹窗或切后台仍保活轮询并通知完成，自动本地缓存流畅播放并一键保存到手机相册 Movies/MyRP（协议与分镜设计借鉴适配自 houssetkrier-collab/rph-h3-worker，已获原作者许可，上游前端来自 STA1N156/RP-Hub）。"
 }
