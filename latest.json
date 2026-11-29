@@ -1,10 +1,10 @@
 {
-  "version": "1.24.0",
-  "versionCode": 55,
-  "apkName": "MyRP-v1.24.0.apk",
-  "apkUrl": "https://cg.chenyifei.xyz/myrp/MyRP-v1.24.0.apk",
-  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.24.0/MyRP-v1.24.0.apk",
-  "sha256": "e4b18f8d337fe7cb32da5095d2958675f85f55682c4025bf2cfc6c2fd2383ae5",
-  "size": 5167677,
-  "notes": "1. 「固定生图」本地永久绑定原图 + 自动生图门控：每张已生成插图按角色、分支与消息槽位在本机持久化，重启、切画风或关闭自动生图后历史插图均秒显原图不重刷、不重复扣费、不因外链过期裂图（仅重抽时更新），关闭自动生图后未出图新占位卡自动隐藏；\n2. 随身画册升级 + 聊天插图懒加载：聊天远距插图按需懒加载更省内存；角色画廊支持本地缩略图、按角色分组分页（「显示更多」）、多选批量删除及按角色清空，预览弹窗新增「动起来」直达 H3 视频工作台；\n3. 通用第三方兼容生图渠道：生图设置支持「第三方兼容生图（NAI 中转 / OpenAI Images）」及 YNAI- 密钥自动识别，支持自定义接口地址、一键填入默认地址并「拉取模型」同步可用模型（固定生图与分级图库灵感致谢 cy-2-u/rp 与 houssetkrier-collab/rp）；\n4. 同步集成小说工坊预设升级：新增写作防雷规则、三页签预设管理与分书分级创作开关。"
+  "version": "1.24.1",
+  "versionCode": 56,
+  "apkName": "MyRP-v1.24.1.apk",
+  "apkUrl": "https://cg.chenyifei.xyz/myrp/MyRP-v1.24.1.apk",
+  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.24.1/MyRP-v1.24.1.apk",
+  "sha256": "57911ed5ea149106689ee760f91af5762be8754b7084759d690efa14a879c6ce",
+  "size": 5168581,
+  "notes": "1. 修复「隐藏顶部状态栏」只变白条不全屏的问题：改用边缘到边缘真全屏布局与挖孔区动态内边距，开启后画面铺满至屏幕顶端；未隐藏时顶部与底部系统栏自动跟随浅色、深色及赛博主题配色；\n2. 消除万象广场、墨匠工坊、小说工坊与轻聊模拟顶部多出的 38px 空白条，卡片标题与顶部操作栏完整露出不遮挡；\n3. 内置集成墨匠 1.24.1 手机工作区读取修复，读取本地文件夹图片、文本与压缩包不再报错；\n4. 完整包含 v1.24.0 固定生图、随身画册升级、插图懒加载与多渠道兼容生图功能。"
 }
