@@ -1,10 +1,10 @@
 {
-  "version": "1.21.2",
-  "versionCode": 52,
-  "apkName": "MyRP-v1.21.2.apk",
-  "apkUrl": "https://cg.chenyifei.xyz/myrp/MyRP-v1.21.2.apk",
-  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.21.2/MyRP-v1.21.2.apk",
-  "sha256": "64e202a174d906f3d157e8d95917c467fe7e58cab82f146b3e4160fafa98f8bf",
-  "size": 5105191,
-  "notes": "1. 新增生图卡片右下角一键下载按钮：每张生图生成完成后，右下角「重新生成」旁直接配有保存按钮，一键保存原图到手机相册（Pictures/MyRP 目录）；\n2. 支持点击聊天图片全屏预览并保存到相册：点开对话里的生图或大图即可全屏查看并一键保存，支持按手机返回键关闭；\n3. 彻底打通外链图片与超大高清图下载保存通道：修复外链生图与大尺寸图片无法保存的问题，随身画册内的存图功能同步升级。"
+  "version": "1.22.0",
+  "versionCode": 53,
+  "apkName": "MyRP-v1.22.0.apk",
+  "apkUrl": "https://cg.chenyifei.xyz/myrp/MyRP-v1.22.0.apk",
+  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.22.0/MyRP-v1.22.0.apk",
+  "sha256": "040415d7e4f4be3faaf78f2b753004e555996c3a49fc9d6f3a9bfa5ec0d157eb",
+  "size": 5113963,
+  "notes": "1. 「预设管理」新增轻量「传/下预设」共享入口：支持浏览搜索他人分享的预设，点开先查看完整正文再决定一键导入或下载，也支持上传分享并随时删除自己的预设（自动拦截疑似密钥）；\n2. 修复世界书/预设/正则搜索始终显示共 5 条及搜索为 0/5 的问题：精准统计真实条目并随增删同步，支持同时检索标题、触发关键词与正文内容；\n3. 新增「隐藏顶部状态栏」可选开关（主题与字体、设置→字体与显示同步可切，全屏按钮同步隐藏状态栏），并加强手机长连接防断连重连与老机型剪贴板复制兜底。"
 }
