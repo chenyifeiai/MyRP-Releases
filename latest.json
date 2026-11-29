@@ -1,10 +1,10 @@
 {
-  "version": "1.23.0",
-  "versionCode": 54,
-  "apkName": "MyRP-v1.23.0.apk",
-  "apkUrl": "https://cg.chenyifei.xyz/myrp/MyRP-v1.23.0.apk",
-  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.23.0/MyRP-v1.23.0.apk",
-  "sha256": "06b810bd73c4608c82a31694f1b56716dae5d0244ffdb20f49a7b8ed13d01a31",
-  "size": 5150501,
-  "notes": "1. 内置原生 H3 视频工作室：在应用内填写 H3 接口地址与个人卡密即可手机本地直连生视频，无需自建中转代理；\n2. 多段对话智能分镜提炼：支持单段/划选、最近 2/4/6/10 轮及自选楼层区间总结提炼成一条连贯中文视频脚本，支持还原策略、视角、有声/无声、画风与自定义分镜模型；\n3. 四大入口 + 挂后台保活成片：支持侧边栏「H3 视频」实时进行中角标、配图左下角「动起来」、消息视频按钮、划选文字「拍这段」及随文高光分镜卡；提交后关闭弹窗或切后台仍保活轮询并通知完成，自动本地缓存流畅播放并一键保存到手机相册 Movies/MyRP（协议与分镜设计借鉴适配自 houssetkrier-collab/rph-h3-worker，已获原作者许可，上游前端来自 STA1N156/RP-Hub）。"
+  "version": "1.24.0",
+  "versionCode": 55,
+  "apkName": "MyRP-v1.24.0.apk",
+  "apkUrl": "https://cg.chenyifei.xyz/myrp/MyRP-v1.24.0.apk",
+  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.24.0/MyRP-v1.24.0.apk",
+  "sha256": "e4b18f8d337fe7cb32da5095d2958675f85f55682c4025bf2cfc6c2fd2383ae5",
+  "size": 5167677,
+  "notes": "1. 「固定生图」本地永久绑定原图 + 自动生图门控：每张已生成插图按角色、分支与消息槽位在本机持久化，重启、切画风或关闭自动生图后历史插图均秒显原图不重刷、不重复扣费、不因外链过期裂图（仅重抽时更新），关闭自动生图后未出图新占位卡自动隐藏；\n2. 随身画册升级 + 聊天插图懒加载：聊天远距插图按需懒加载更省内存；角色画廊支持本地缩略图、按角色分组分页（「显示更多」）、多选批量删除及按角色清空，预览弹窗新增「动起来」直达 H3 视频工作台；\n3. 通用第三方兼容生图渠道：生图设置支持「第三方兼容生图（NAI 中转 / OpenAI Images）」及 YNAI- 密钥自动识别，支持自定义接口地址、一键填入默认地址并「拉取模型」同步可用模型（固定生图与分级图库灵感致谢 cy-2-u/rp 与 houssetkrier-collab/rp）；\n4. 同步集成小说工坊预设升级：新增写作防雷规则、三页签预设管理与分书分级创作开关。"
 }
