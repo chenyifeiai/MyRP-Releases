@@ -1,11 +1,11 @@
 {
-  "version": "1.24.9",
-  "versionCode": 64,
+  "version": "1.25.0",
+  "versionCode": 65,
   "date": "2026-12-01",
-  "apkName": "MyRP-v1.24.9.apk",
-  "apkUrl": "https://cg.chenyifei.xyz/myrp/MyRP-v1.24.9.apk",
-  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.24.9/MyRP-v1.24.9.apk",
-  "sha256": "b8c1350c3722182390d92b011e0a2207c05d5ce0571826c3094c55e87c2c12dc",
-  "size": 5232871,
-  "notes": "1. 新增「指定位置生图」按需插画功能（反馈 #17）：关闭自动生图时，长按划选正文浮出「画这段｜拍这段」双按钮，或点击 AI 回复底部操作栏生图按钮选择段落，即可在指定段落后按需生成单张插图（支持单次比例、画面补充说明及先行提炼微调标签）；\n2. 全程不开启自动生图、不消耗后续对话额度；插入到已有插图前时自动顺移后续固定图编号，新旧固定图持久锁存互不覆盖；\n3. 完整包含 v1.24.8 重绘与切换分支生图隔离、手机全屏防闪、悬浮球「更新汇总」排版修复及 H3 双模式导演协议升级。"
+  "apkName": "MyRP-v1.25.0.apk",
+  "apkUrl": "https://cg.chenyifei.xyz/myrp/MyRP-v1.25.0.apk",
+  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.0/MyRP-v1.25.0.apk",
+  "sha256": "4cce374b8bb1f28c2d881b74d097405d88aad57d92479f0d822f3af8898e09e1",
+  "size": 5249803,
+  "notes": "1. 修复开启「随机工具」触发调用时的空指针报错（反馈 #18），工具调用与续接对话稳定可用；\n2. H3 视频工作室同步最新 5 大升级：新增「H3 精简三段」「中文直出」与升级版「六区块导演」三大协议、三档亲密尺度与 3D/奇幻超现实画风、模型拒答保护不覆盖原提示词、看图提取客观外貌档案实现与写词模型解耦；\n3. 内置 8 套精选镜头配方（含 2 套可一键填入的官方范例）、新增「防呆滞/闭嘴」「强运镜」「升声景」一键微调，以及 6 项官方实时体检与自动修复；\n4. 完整包含 v1.24.9 指定位置按需生图功能与前序全部修复。"
 }
