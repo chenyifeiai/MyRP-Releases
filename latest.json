@@ -1,11 +1,11 @@
 {
-  "version": "1.24.8",
-  "versionCode": 63,
+  "version": "1.24.9",
+  "versionCode": 64,
   "date": "2026-12-01",
-  "apkName": "MyRP-v1.24.8.apk",
-  "apkUrl": "https://cg.chenyifei.xyz/myrp/MyRP-v1.24.8.apk",
-  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.24.8/MyRP-v1.24.8.apk",
-  "sha256": "3f071bf0aec4bfcec653be9ed8351fcf16637b83327cad13af0db497c5be5d46",
-  "size": 5225659,
-  "notes": "1. 彻底修复消息重绘与单图重抽被旧图缓存占住的问题：为固定生图槽位加入候选版本隔离与全新版本号缓存，切换候选回复或重抽后新图即时显示不被顶替；\n2. 修复安卓全屏反复闪烁（反馈 #16）及悬浮球「更新汇总」列表卡片被压扁问题；\n3. 升级 H3 视频工作室真机本地图库读取、过滤推理标签与双模式导演提示词（英文电影指令 + 中文台词与 30 秒两幕过渡），并保留五条视觉铁律；\n4. 同步优化墨匠世界书背景交代（反馈 #15，已热更新）并放宽服务器带视频反馈上传限制。"
+  "apkName": "MyRP-v1.24.9.apk",
+  "apkUrl": "https://cg.chenyifei.xyz/myrp/MyRP-v1.24.9.apk",
+  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.24.9/MyRP-v1.24.9.apk",
+  "sha256": "b8c1350c3722182390d92b011e0a2207c05d5ce0571826c3094c55e87c2c12dc",
+  "size": 5232871,
+  "notes": "1. 新增「指定位置生图」按需插画功能（反馈 #17）：关闭自动生图时，长按划选正文浮出「画这段｜拍这段」双按钮，或点击 AI 回复底部操作栏生图按钮选择段落，即可在指定段落后按需生成单张插图（支持单次比例、画面补充说明及先行提炼微调标签）；\n2. 全程不开启自动生图、不消耗后续对话额度；插入到已有插图前时自动顺移后续固定图编号，新旧固定图持久锁存互不覆盖；\n3. 完整包含 v1.24.8 重绘与切换分支生图隔离、手机全屏防闪、悬浮球「更新汇总」排版修复及 H3 双模式导演协议升级。"
 }
