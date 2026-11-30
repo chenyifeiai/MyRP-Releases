@@ -1,10 +1,11 @@
 {
-  "version": "1.24.5",
-  "versionCode": 60,
-  "apkName": "MyRP-v1.24.5.apk",
-  "apkUrl": "https://cg.chenyifei.xyz/myrp/MyRP-v1.24.5.apk",
-  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.24.5/MyRP-v1.24.5.apk",
-  "sha256": "c02ec95df6517f17c248a6312bbf5472f74203c12a02aa1ad825f39a25a2287e",
-  "size": 5180639,
-  "notes": "1. 彻底修复安卓真机上无论新旧卡片 UI 手指按着都划不动页面的问题：由外层页面统一接管全部聊天卡片框并自动清理早期冻结旧壳，消除安卓浏览内核对竖向滑动的抢占取消以及微像素假溢出卡死，保证手机全宽排版不缩水的同时按哪都能顺滑翻页；\n2. 完整包含 v1.24.4 长按发送键切换「叙事节奏 · 颗粒度」（细腻高互动/正常/快速推进，带「细/快」小角标提示与防误发保护）；\n3. 完整包含 v1.24.3 固定生图加固、夜间模式智能明暗识别、生图防无头「主角出镜方式」开关及内置工坊打字防下移优化。"
+  "version": "1.24.8",
+  "versionCode": 63,
+  "date": "2026-12-01",
+  "apkName": "MyRP-v1.24.8.apk",
+  "apkUrl": "https://cg.chenyifei.xyz/myrp/MyRP-v1.24.8.apk",
+  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.24.8/MyRP-v1.24.8.apk",
+  "sha256": "3f071bf0aec4bfcec653be9ed8351fcf16637b83327cad13af0db497c5be5d46",
+  "size": 5225659,
+  "notes": "1. 彻底修复消息重绘与单图重抽被旧图缓存占住的问题：为固定生图槽位加入候选版本隔离与全新版本号缓存，切换候选回复或重抽后新图即时显示不被顶替；\n2. 修复安卓全屏反复闪烁（反馈 #16）及悬浮球「更新汇总」列表卡片被压扁问题；\n3. 升级 H3 视频工作室真机本地图库读取、过滤推理标签与双模式导演提示词（英文电影指令 + 中文台词与 30 秒两幕过渡），并保留五条视觉铁律；\n4. 同步优化墨匠世界书背景交代（反馈 #15，已热更新）并放宽服务器带视频反馈上传限制。"
 }
