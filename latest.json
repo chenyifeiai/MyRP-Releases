@@ -1,11 +1,11 @@
 {
-  "version": "1.25.3",
-  "versionCode": 68,
+  "version": "1.25.6",
+  "versionCode": 71,
   "date": "2026-12-01",
-  "apkName": "MyRP-v1.25.3.apk",
-  "apkUrl": "https://cg.chenyifei.xyz/myrp/MyRP-v1.25.3.apk",
-  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.3/MyRP-v1.25.3.apk",
-  "sha256": "8bb05c4891a50ab7e40cccdd5c2a3aad0177e5b92aae2dc84924de1aaa97ee21",
-  "size": 5264315,
-  "notes": "1. 修复切换风格主题后底部导航栏按钮失效（反馈 #24）：调整底部导航栏装配时机并改用统一点击委托，消除切主题重开后底栏“能按但切不动页面”的问题；\n2. 修复玩角色卡下方拉出大白框与切回短页签不回弹（反馈 #25）：识别并解除卡片内外层按视口撑满造成的嵌套自我撑大死循环与闪烁余量，屏蔽隐藏浮层误测算，并同步接管修复历史聊天记录里保存的旧版角色卡界面；\n3. 修复每次退出重进模型温度重置回 1.0（反馈 #27）：移除启动时的强制覆盖逻辑，正常保留上次调节并保存的模型温度值。"
+  "apkName": "MyRP-v1.25.6.apk",
+  "apkUrl": "https://cg.chenyifei.xyz/myrp/MyRP-v1.25.6.apk",
+  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.6/MyRP-v1.25.6.apk",
+  "sha256": "86ba3f942c813ea383f1eef017de49dbb61c1b63dc37de8d0a9e797f507447e5",
+  "size": 5286611,
+  "notes": "1. 精修三套皮肤并精简列表：定稿「二次元漫画」（底栏为聊天/角色卡管理/万象广场/墨匠工坊/更多）、「苹果液态玻璃」与「Galgame 视觉小说」单舞台模式，移除未打磨的 6 套旧皮肤；\n2. 接入「万象灯塔」在线入口（反馈 #30、#34）：侧边栏「在线」升级为 2×2 四格加入万象灯塔，支持 3 秒渐进呈现与内嵌登录状态持久保存；\n3. 彻底修复角色卡下方空白容器与 100% 原大闪烁收不回去（反馈 #32、#33）：修复安卓 12 内核样式嵌套属性跳过高度清理的根因，补齐全档位防字体畸变锁定、透明撑大探测、防抖熔断与历史旧卡片自动升级；\n4. 修复轻聊切到「我」底栏消失与锁死滚动（反馈 #31）：隔离角色卡辅助逻辑不误伤轻聊等全屏内嵌页，并优化轻聊小屏排版与底部安全间距。"
 }
