@@ -1,11 +1,11 @@
 {
-  "version": "1.25.10",
-  "versionCode": 75,
+  "version": "1.25.11",
+  "versionCode": 76,
   "date": "2026-12-02",
-  "apkName": "MyRP-v1.25.10.apk",
-  "apkUrl": "https://cg.chenyifei.xyz/myrp/MyRP-v1.25.10.apk",
-  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.10/MyRP-v1.25.10.apk",
-  "sha256": "cf190b87fb5b1ab0000c6fcd3ad46dec20b144c1b6e7539a95daac44e6541e5a",
-  "size": 5310355,
-  "notes": "1. 聊天页新增「生图清晰度」一键切换：聊天的生图快捷面板新增 默认 / 1K 快 / 2K 清 / 4K 极清 四档快切，设置页同步补充各档位速度与画质说明，EvoLink 预设默认清晰度调优为更快的 1K（玩家可随时手动切 2K/4K）；\n2. 修复 100% 出图后缓慢逐行刷图与重复抢带宽：手机端拿到成图外链后改为安卓原生后台单次流式下载直接落盘并压缩为高清 WebP，卡片进度条实时展示下载百分比与 MB 数；落盘完毕直接从本机整张秒出，不再重复触发固定图库二次下载抢网速。"
+  "apkName": "MyRP-v1.25.11.apk",
+  "apkUrl": "https://cg.chenyifei.xyz/myrp/MyRP-v1.25.11.apk",
+  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.11/MyRP-v1.25.11.apk",
+  "sha256": "665d56afc624054415f5145a1475eee76b8a09b47ce3a5042674c54515bed4fb",
+  "size": 5311683,
+  "notes": "1. 修复外部图床生图加载变慢：公开图床成图改回浏览器高速多路直连显示，彻底消除原生单连接排队导致的数分钟卡顿，仅在加载异常时自动切换原生兜底重试一次；\n2. 零二次下载本地缓存与线程池隔离：成图显示完成后优先复用浏览器内存缓存或画布直接保存为本地高清 WebP，避免重复下载抢带宽；原生兜底缓存改用独立线程池并支持超时主动中断。"
 }
