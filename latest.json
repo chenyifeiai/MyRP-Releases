@@ -1,11 +1,11 @@
 {
-  "version": "1.25.8",
-  "versionCode": 73,
+  "version": "1.25.9",
+  "versionCode": 74,
   "date": "2026-12-02",
-  "apkName": "MyRP-v1.25.8.apk",
-  "apkUrl": "https://cg.chenyifei.xyz/myrp/MyRP-v1.25.8.apk",
-  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.8/MyRP-v1.25.8.apk",
-  "sha256": "927fe0c42692dc892ac6470363e38e7153b86a32515c13dc94e54f9b744fc349",
-  "size": 5305811,
-  "notes": "1. 新增「生图线路列表」与聊天页一键切换：支持在设置页保存多套常用生图站线路（内附 EvoLink、Image2Pro、APIMart、NAI 中转、对话出图快捷预设，仅预填公开地址与推荐协议），并在聊天生图快捷面板随时切换，切出或切回内置 Sta1n 时自动保留原密钥不丢失；\n2. 升级四合一通用生图引擎：标准生图不再强塞 NAI 杂参数，同步直出站直接取图，异步任务站（如 EvoLink、APIMart）自动轮询进度并实时推进卡片进度条，成品外链自动拉回本机存盘防止 24 小时后过期；同时完整保留 NAI 中转协议并新增对话接口出图提取；\n3. 尺寸写法、画质档位与密钥安全隔离：每条生图线路支持独立选宽高比、长屏比例、标准像素或 NAI 像素以及画质档位（如 1K / 2K / 4K / high）；切换第三方生图站时自动屏蔽内置额度查询，不在规则属性内写入或向外部图床透传第三方密钥。"
+  "apkName": "MyRP-v1.25.9.apk",
+  "apkUrl": "https://cg.chenyifei.xyz/myrp/MyRP-v1.25.9.apk",
+  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.9/MyRP-v1.25.9.apk",
+  "sha256": "872048e3758a2d638493518f0f13e496eaa2ef01973e0274b2665abf731c9366",
+  "size": 5308375,
+  "notes": "1. 生图模型拉取自动筛选与防污染：从综合生图站拉取模型清单时自动识别并优先展示生图模型，屏蔽纯对话、向量、语音、视频模型，不再污染生图版本下拉框；\n2. 解除前 24 个截断并新增搜索与「仅看生图 / 查看全部」切换：展示上限提升至每次 80 个，支持输入关键词跨全站模型实时搜索（如 5.5、seedream、banana、gpt-image），切换生图线路自动清空旧站临时列表，并明确支持直接手填后台准确模型名。"
 }
