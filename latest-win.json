@@ -1,0 +1,9 @@
+{
+  "version": "1.25.11",
+  "date": "2026-12-02",
+  "winName": "MyRP-Win-v1.25.11-portable.zip",
+  "winUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.11/MyRP-Win-v1.25.11-portable.zip",
+  "sha256": "2749d42434cfd2c219bac72f51d036973f143800e45aa3590d44f1c9cbcdc4b8",
+  "size": 117473990,
+  "notes": "MyRP Windows 绿色免装初版上线：\n1. 与手机版完全共用同一套核心，下载解压双击即用；自动跟随系统代理并支持本地图片缓存与三合一分块备份互通；\n2. 配备一体化融合顶栏，实时跟随四套主题 × 日夜模式共 8 套皮肤变装，支持置顶、日夜快切与全屏；\n3. 内置独立电脑端更新通道（多条加速路线），后续新版解压覆盖即可，聊天记录与角色卡自动保留。"
+}
