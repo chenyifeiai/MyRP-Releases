@@ -1,9 +1,9 @@
 {
-  "version": "1.25.13",
+  "version": "1.25.14",
   "date": "2026-12-03",
-  "winName": "MyRP-Win-v1.25.13-portable.zip",
-  "winUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.13/MyRP-Win-v1.25.13-portable.zip",
-  "sha256": "36d99411929d45013c61cc93c9d99ffcb4854520919175fdbb87ae092b29e96e",
-  "size": 117494734,
-  "notes": "Windows 电脑免装版同步升级至 v1.25.13（与手机端共享全部 9 项优化与修复，保留绿色目录内聊天记录与配置）：\n1. 修复更新关联角色不实时刷新世界书与正则、聊天记录导出命名规范化及带序号文件兼容导入、加强切后台返回底栏恢复；\n2. 新增多套自定义画师串管理与聊天快切、可拖动贴边悬浮菜单按钮、正则/世界书/预设一键全选及批量启用禁用；\n3. 新增独立 UI 模板导入入口（兼容多格式）与群聊角色语音试听、音调/语速独立微调滑块。"
+  "winName": "MyRP-Win-v1.25.14-portable.zip",
+  "winUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.14/MyRP-Win-v1.25.14-portable.zip",
+  "sha256": "09601011b728e1f215c74391b645febb93f46e83b2491a27df7cd85cc6852c89",
+  "size": 117493520,
+  "notes": "Windows 电脑免装版同步升级至 v1.25.14（保留绿色目录内聊天记录与配置）：\n1. 同步内置墨匠世界书写入与修复增强：存在重复条目编号时不再误拦正常正文修改与开关设置，支持体检一键自动重编重复编号，支持批量切换「关键词按正则匹配」；\n2. 同步客户端公共脚本修正与更新记录。"
 }
