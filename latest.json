@@ -1,11 +1,12 @@
 {
-  "version": "1.25.16",
-  "versionCode": 81,
+  "version": "1.25.17",
+  "versionCode": 82,
+  "minShellVersionCode": 82,
   "date": "2026-12-04",
-  "apkName": "MyRP-v1.25.16.apk",
-  "apkUrl": "https://cg.chenyifei.xyz/myrp/MyRP-v1.25.16.apk",
-  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.16/MyRP-v1.25.16.apk",
-  "sha256": "fdc1d23b26f89567ee972b3e754c9f5bad9281e9a7a6b723cc540e43fac6943c",
-  "size": 5453454,
-  "notes": "1. 内置墨匠支持为角色卡导入界面模板（反馈 #71）：\n- 墨匠编辑区 UI 模板板块与快捷模块面板新增「导入 UI」入口，兼容软件/墨匠导出的 UI 模板 JSON、含界面模板的角色卡 JSON/PNG 与独立 HTML 文件（误选正则或世界书会自动提示前往对应页面导入），导入前自动存快照、重名可选覆盖或追加为副本并即时刷新预览；\n- 内置墨匠额外新增「从 MyRP 模板库导入」弹窗（适配深浅色模式），可直接勾选软件已存的全局或角色卡模板一键导入当前工程。\n2. 聊天请求头与 API Key 异常字符防护加固：\n- 发送请求前自动清除密钥和请求头里夹带的零宽空白符与误贴换行，检测到中文、表情、全角符号或扩展脚本写入非法请求头时直接弹出清晰的中文排查提示。"
+  "apkName": "MyRP-v1.25.17.apk",
+  "apkUrl": "https://cg.chenyifei.xyz/myrp/MyRP-v1.25.17.apk",
+  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.17/MyRP-v1.25.17.apk",
+  "sha256": "4a146a6df4feccc4916f583acf2dbf8ca181a92481191f147a4f075d89c8590e",
+  "size": 5465450,
+  "notes": "1. 上线双端统一整包界面静默热更新通道：\n- 后续绝大多数功能更新、界面美化与修复只需后台静默下载约 2.3 MB 热更包，下次启动自动启用（也可点底部浮窗「立即刷新」立刻生效）；\n- 内置启动异常看门狗（连续两次未正常进主页自动无损回退原版）以及「恢复内置原版」按钮。\n2. 同步内置墨匠 RP-Hub 试玩桥接修复（解决一直停在等待就绪的问题）。"
 }
