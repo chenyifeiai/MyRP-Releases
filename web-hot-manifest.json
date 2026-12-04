@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T11:23:52Z",
+  "updatedAt": "2026-12-04T12:12:04Z",
   "web": {
-    "version": "1.25.17",
+    "version": "1.25.18",
     "minAppVersionCode": 82,
     "maxAppVersionCode": 0,
-    "zipName": "MyRP-web-v1.25.17.zip",
-    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.17.zip",
-    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.17/MyRP-web-v1.25.17.zip",
-    "sha256": "262e84ae07de96011a7c455db0abd52b753a3a385a8121904e64ff6d661675dd",
-    "size": 2400544,
-    "notes": "上线双端统一整包界面静默热更新、Windows 一键原地自动覆盖升级，并同步修复内置墨匠试玩握手卡顿。",
+    "zipName": "MyRP-web-v1.25.18.zip",
+    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.18.zip",
+    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.18/MyRP-web-v1.25.18.zip",
+    "sha256": "24b8c3946baa4f2b301013da94cca14e1a0362c78b083ff549c0260e1b967c24",
+    "size": 2422817,
+    "notes": "轻聊新增多角色卡智能拆分与一键拉群；内置墨匠新增生图工作区与会话内生图（自动复用 MyRP 生图配置）",
     "date": "2026-12-04",
-    "updatedAt": "2026-12-04T11:23:52Z"
+    "updatedAt": "2026-12-04T12:12:04Z"
   }
 }
