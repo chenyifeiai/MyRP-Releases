@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T12:12:04Z",
+  "updatedAt": "2026-12-04T12:56:58Z",
   "web": {
-    "version": "1.25.18",
+    "version": "1.25.19",
     "minAppVersionCode": 82,
     "maxAppVersionCode": 0,
-    "zipName": "MyRP-web-v1.25.18.zip",
-    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.18.zip",
-    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.18/MyRP-web-v1.25.18.zip",
-    "sha256": "24b8c3946baa4f2b301013da94cca14e1a0362c78b083ff549c0260e1b967c24",
-    "size": 2422817,
-    "notes": "轻聊新增多角色卡智能拆分与一键拉群；内置墨匠新增生图工作区与会话内生图（自动复用 MyRP 生图配置）",
+    "zipName": "MyRP-web-v1.25.19.zip",
+    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.19.zip",
+    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.19/MyRP-web-v1.25.19.zip",
+    "sha256": "6125e49c289ad1c0146051a0e659fab76a705480f6bf45591d5ab06b92711259",
+    "size": 2634324,
+    "notes": "新增主站（sta1n）16 位备份密钥一键迁入 MyRP：支持先预览清单，遇同名同卡可自由选另存副本保留两份、覆盖或跳过，安卓/电脑/苹果网页三端通用",
     "date": "2026-12-04",
-    "updatedAt": "2026-12-04T12:12:04Z"
+    "updatedAt": "2026-12-04T12:56:58Z"
   }
 }
