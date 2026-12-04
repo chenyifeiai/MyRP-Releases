@@ -1,9 +1,11 @@
 {
-  "version": "1.25.16",
+  "version": "1.25.17",
+  "versionCode": 82,
+  "minShellVersionCode": 82,
   "date": "2026-12-04",
-  "winName": "MyRP-Win-v1.25.16-portable.zip",
-  "winUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.16/MyRP-Win-v1.25.16-portable.zip",
-  "sha256": "8d379963a3e4d45d7a4a9dbee06022cbde14eabebb6ead940b5c0b9bb9b2cb00",
-  "size": 121116929,
-  "notes": "Windows 电脑免装版同步升级至 v1.25.16（保留绿色目录内聊天记录与配置）：\n1. 内置墨匠支持为角色卡导入 UI 模板文件（JSON/PNG/HTML），并新增「从 MyRP 模板库导入」一键勾选导入已有全局或角色卡模板（反馈 #71）；\n2. 加固聊天请求头与 API Key 异常字符清理和中文拦截提示，避免误贴不可见符号或脚本异常请求头抛出英文报错。"
+  "winName": "MyRP-Win-v1.25.17-portable.zip",
+  "winUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.17/MyRP-Win-v1.25.17-portable.zip",
+  "sha256": "2594dcc3164da95d945cef9d5ef1a7b1e9707f3e88d92bbac86882021fa1ca9c",
+  "size": 121131508,
+  "notes": "Windows 电脑免装版升级至 v1.25.17（自动保留便携 data 目录与聊天数据）：\n1. 支持应用内一键原地自动覆盖升级并重启（无需再手动解压替换）；\n2. 新增与手机端同步的整包界面静默热更新通道（约 2.3 MB 后台秒下），附带崩溃自动回退与一键恢复内置原版；\n3. 同步修复内置墨匠试玩握手卡顿。"
 }
