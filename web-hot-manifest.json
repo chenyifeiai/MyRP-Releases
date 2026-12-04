@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-04T11:23:52Z",
+  "web": {
+    "version": "1.25.17",
+    "minAppVersionCode": 82,
+    "maxAppVersionCode": 0,
+    "zipName": "MyRP-web-v1.25.17.zip",
+    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.17.zip",
+    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.17/MyRP-web-v1.25.17.zip",
+    "sha256": "262e84ae07de96011a7c455db0abd52b753a3a385a8121904e64ff6d661675dd",
+    "size": 2400544,
+    "notes": "上线双端统一整包界面静默热更新、Windows 一键原地自动覆盖升级，并同步修复内置墨匠试玩握手卡顿。",
+    "date": "2026-12-04",
+    "updatedAt": "2026-12-04T11:23:52Z"
+  }
+}
