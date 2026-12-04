@@ -1,9 +1,9 @@
 {
-  "version": "1.25.15",
+  "version": "1.25.16",
   "date": "2026-12-04",
-  "winName": "MyRP-Win-v1.25.15-portable.zip",
-  "winUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.15/MyRP-Win-v1.25.15-portable.zip",
-  "sha256": "7d2af059d1456e5395587b4317db8effcc270619775fbb7806bfb0500837f756",
-  "size": 121107106,
-  "notes": "Windows 电脑免装版同步升级至 v1.25.15（保留绿色目录内聊天记录与配置）：\n1. 修复深色模式正文美化卡片与独立小窗底色适配（反馈 #70），并补齐多处聊天小控件暗色样式；\n2. 同步内置墨匠最新修复（反馈 #66、#67、#68、#101、#102、#103）：补齐制作设置与词条排版实时说明、窄屏弹窗与紧凑编辑布局、多轮清理删改放行，以及 RP-Hub 兼容 UI 模板导出。"
+  "winName": "MyRP-Win-v1.25.16-portable.zip",
+  "winUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.16/MyRP-Win-v1.25.16-portable.zip",
+  "sha256": "8d379963a3e4d45d7a4a9dbee06022cbde14eabebb6ead940b5c0b9bb9b2cb00",
+  "size": 121116929,
+  "notes": "Windows 电脑免装版同步升级至 v1.25.16（保留绿色目录内聊天记录与配置）：\n1. 内置墨匠支持为角色卡导入 UI 模板文件（JSON/PNG/HTML），并新增「从 MyRP 模板库导入」一键勾选导入已有全局或角色卡模板（反馈 #71）；\n2. 加固聊天请求头与 API Key 异常字符清理和中文拦截提示，避免误贴不可见符号或脚本异常请求头抛出英文报错。"
 }
