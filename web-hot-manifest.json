@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T12:56:58Z",
+  "updatedAt": "2026-12-05T05:26:46Z",
   "web": {
-    "version": "1.25.19",
+    "version": "1.25.20",
     "minAppVersionCode": 82,
     "maxAppVersionCode": 0,
-    "zipName": "MyRP-web-v1.25.19.zip",
-    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.19.zip",
-    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.19/MyRP-web-v1.25.19.zip",
-    "sha256": "6125e49c289ad1c0146051a0e659fab76a705480f6bf45591d5ab06b92711259",
-    "size": 2634324,
-    "notes": "新增主站（sta1n）16 位备份密钥一键迁入 MyRP：支持先预览清单，遇同名同卡可自由选另存副本保留两份、覆盖或跳过，安卓/电脑/苹果网页三端通用",
-    "date": "2026-12-04",
-    "updatedAt": "2026-12-04T12:56:58Z"
+    "zipName": "MyRP-web-v1.25.20.zip",
+    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.20.zip",
+    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.20/MyRP-web-v1.25.20.zip",
+    "sha256": "fda525f2a696c1b9607195bb6996720e18222d1f0d26b7ecbecfb14b787728d2",
+    "size": 2673178,
+    "notes": "全新上线「边玩边改 · 墨匠副驾」：支持聊天分栏/半屏直改角色卡、分支沙盒试玩与定稿同步墨匠、重抽/原地刷新验货、墨匠工作台大改一键热更新、剧情一键沉淀世界书、全局改卡规则自动复用及截图看图修界面",
+    "date": "2026-12-05",
+    "updatedAt": "2026-12-05T05:26:46Z"
   }
 }
