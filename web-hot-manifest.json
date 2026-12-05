@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T05:26:46Z",
+  "updatedAt": "2026-12-05T05:36:01Z",
   "web": {
     "version": "1.25.20",
     "minAppVersionCode": 82,
@@ -8,10 +8,10 @@
     "zipName": "MyRP-web-v1.25.20.zip",
     "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.20.zip",
     "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.20/MyRP-web-v1.25.20.zip",
-    "sha256": "fda525f2a696c1b9607195bb6996720e18222d1f0d26b7ecbecfb14b787728d2",
-    "size": 2673178,
+    "sha256": "1bb48a575defad2ef14e8ce147e03fc70a2de0a65e75f720f93e4492500cdf54",
+    "size": 2673224,
     "notes": "全新上线「边玩边改 · 墨匠副驾」：支持聊天分栏/半屏直改角色卡、分支沙盒试玩与定稿同步墨匠、重抽/原地刷新验货、墨匠工作台大改一键热更新、剧情一键沉淀世界书、全局改卡规则自动复用及截图看图修界面",
     "date": "2026-12-05",
-    "updatedAt": "2026-12-05T05:26:46Z"
+    "updatedAt": "2026-12-05T05:36:01Z"
   }
 }
