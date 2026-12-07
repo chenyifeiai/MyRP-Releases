@@ -8,7 +8,5 @@
   "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.28/MyRP-v1.25.28.apk",
   "sha256": "7bd4bbf0759a881499fcca517bb84488618d0c3667685a8ca2932b8394e7ea95",
   "size": 5798810,
-  "notes": "1. 新增通用 WebDAV 网盘云备份与恢复（支持坚果云、Alist / OpenList、群晖 NAS、Nextcloud 等任意标准 WebDAV 网盘，在「设置 → 数据 → 存储管家」内一键备份三合一全量数据、查看云端列表及勾选恢复）。
-2. 新增安卓下载目录原子写入保护（全部写完再对外可见，避免生成 0 字节空文件）。
-3. 内置截止 v1.25.27 的全部功能（故事分支隔离、UI 模板手动改变量与独立 API、世界书分页筛选与墨匠体验优化等）。"
+  "notes": "1. 新增通用 WebDAV 网盘云备份与恢复（支持坚果云、Alist / OpenList、群晖 NAS、Nextcloud 等任意标准 WebDAV 网盘，在「设置 → 数据 → 存储管家」内一键备份三合一全量数据、查看云端列表及勾选恢复）。\n2. 新增安卓下载目录原子写入保护（全部写完再对外可见，避免生成 0 字节空文件）。\n3. 内置截止 v1.25.27 的全部功能（故事分支隔离、UI 模板手动改变量与独立 API、世界书分页筛选与墨匠体验优化等）。"
 }
