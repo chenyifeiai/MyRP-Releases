@@ -1,12 +1,12 @@
 {
-  "version": "1.25.28",
-  "versionCode": 83,
+  "version": "1.25.30",
+  "versionCode": 84,
   "minShellVersionCode": 82,
   "date": "2026-12-07",
-  "apkName": "MyRP-v1.25.28.apk",
-  "apkUrl": "https://cg.chenyifei.xyz/myrp/MyRP-v1.25.28.apk",
-  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.28/MyRP-v1.25.28.apk",
-  "sha256": "7bd4bbf0759a881499fcca517bb84488618d0c3667685a8ca2932b8394e7ea95",
-  "size": 5798810,
-  "notes": "1. 新增通用 WebDAV 网盘云备份与恢复（支持坚果云、Alist / OpenList、群晖 NAS、Nextcloud 等任意标准 WebDAV 网盘，在「设置 → 数据 → 存储管家」内一键备份三合一全量数据、查看云端列表及勾选恢复）。\n2. 新增安卓下载目录原子写入保护（全部写完再对外可见，避免生成 0 字节空文件）。\n3. 内置截止 v1.25.27 的全部功能（故事分支隔离、UI 模板手动改变量与独立 API、世界书分页筛选与墨匠体验优化等）。"
+  "apkName": "MyRP-v1.25.30.apk",
+  "apkUrl": "https://cg.chenyifei.xyz/myrp/MyRP-v1.25.30.apk",
+  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.30/MyRP-v1.25.30.apk",
+  "sha256": "93e61410efdbb487180067792dc8926d0bcebc585f5c50ddab0ef03b9484e982",
+  "size": 5799622,
+  "notes": "1. 内置墨匠新增加载中防空覆盖与切后台即时落盘保护，避免未加载完成时退出覆盖会话上下文。\n2. 修复热更新与安装包检查并发抢跑及版本比较偏差，不再出现刷新完热更新又重复弹出旧安装包下载。\n3. 三端对齐 v1.25.30，安装包直接内置通用 WebDAV 云备份与恢复、原生下载原子写入保护、UI 模板手动改变量与独立 API 等全部更新。"
 }
