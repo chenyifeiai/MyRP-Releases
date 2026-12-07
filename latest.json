@@ -1,12 +1,14 @@
 {
-  "version": "1.25.17",
-  "versionCode": 82,
+  "version": "1.25.28",
+  "versionCode": 83,
   "minShellVersionCode": 82,
-  "date": "2026-12-04",
-  "apkName": "MyRP-v1.25.17.apk",
-  "apkUrl": "https://cg.chenyifei.xyz/myrp/MyRP-v1.25.17.apk",
-  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.17/MyRP-v1.25.17.apk",
-  "sha256": "4a146a6df4feccc4916f583acf2dbf8ca181a92481191f147a4f075d89c8590e",
-  "size": 5465450,
-  "notes": "1. 上线双端统一整包界面静默热更新通道：\n- 后续绝大多数功能更新、界面美化与修复只需后台静默下载约 2.3 MB 热更包，下次启动自动启用（也可点底部浮窗「立即刷新」立刻生效）；\n- 内置启动异常看门狗（连续两次未正常进主页自动无损回退原版）以及「恢复内置原版」按钮。\n2. 同步内置墨匠 RP-Hub 试玩桥接修复（解决一直停在等待就绪的问题）。"
+  "date": "2026-12-07",
+  "apkName": "MyRP-v1.25.28.apk",
+  "apkUrl": "https://cg.chenyifei.xyz/myrp/MyRP-v1.25.28.apk",
+  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.28/MyRP-v1.25.28.apk",
+  "sha256": "7bd4bbf0759a881499fcca517bb84488618d0c3667685a8ca2932b8394e7ea95",
+  "size": 5798810,
+  "notes": "1. 新增通用 WebDAV 网盘云备份与恢复（支持坚果云、Alist / OpenList、群晖 NAS、Nextcloud 等任意标准 WebDAV 网盘，在「设置 → 数据 → 存储管家」内一键备份三合一全量数据、查看云端列表及勾选恢复）。
+2. 新增安卓下载目录原子写入保护（全部写完再对外可见，避免生成 0 字节空文件）。
+3. 内置截止 v1.25.27 的全部功能（故事分支隔离、UI 模板手动改变量与独立 API、世界书分页筛选与墨匠体验优化等）。"
 }
