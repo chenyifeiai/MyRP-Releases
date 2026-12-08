@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T05:36:01Z",
+  "updatedAt": "2026-12-08T15:12:54Z",
   "web": {
-    "version": "1.25.20",
+    "version": "1.25.38",
     "minAppVersionCode": 82,
     "maxAppVersionCode": 0,
-    "zipName": "MyRP-web-v1.25.20.zip",
-    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.20.zip",
-    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.20/MyRP-web-v1.25.20.zip",
-    "sha256": "1bb48a575defad2ef14e8ce147e03fc70a2de0a65e75f720f93e4492500cdf54",
-    "size": 2673224,
-    "notes": "全新上线「边玩边改 · 墨匠副驾」：支持聊天分栏/半屏直改角色卡、分支沙盒试玩与定稿同步墨匠、重抽/原地刷新验货、墨匠工作台大改一键热更新、剧情一键沉淀世界书、全局改卡规则自动复用及截图看图修界面",
-    "date": "2026-12-05",
-    "updatedAt": "2026-12-05T05:36:01Z"
+    "zipName": "MyRP-web-v1.25.38.zip",
+    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.38.zip",
+    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.38/MyRP-web-v1.25.38.zip",
+    "sha256": "266471eed8afc0a6a22dc60a9959969ee0a642f055b7e3b6518e994ca9b5dca1",
+    "size": 2800560,
+    "notes": "v1.25.38：新增 WebDAV 网盘分类勾选与按条增量云同步（角色按单卡独立文件、双端冲突弹窗处理）；新增外接语音朗读（BYO TTS 接口，支持 OpenAI 兼容、自定义 POST/GET 模板及设备自带免费朗读、角色专属音色与语速）。",
+    "date": "2026-12-08",
+    "updatedAt": "2026-12-08T15:12:54Z"
   }
 }
