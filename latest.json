@@ -1,12 +1,12 @@
 {
-  "version": "1.25.30",
-  "versionCode": 84,
+  "version": "1.25.35",
+  "versionCode": 85,
   "minShellVersionCode": 82,
-  "date": "2026-12-07",
-  "apkName": "MyRP-v1.25.30.apk",
-  "apkUrl": "https://cg.chenyifei.xyz/myrp/MyRP-v1.25.30.apk",
-  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.30/MyRP-v1.25.30.apk",
-  "sha256": "93e61410efdbb487180067792dc8926d0bcebc585f5c50ddab0ef03b9484e982",
-  "size": 5799622,
-  "notes": "1. 内置墨匠新增加载中防空覆盖与切后台即时落盘保护，避免未加载完成时退出覆盖会话上下文。\n2. 修复热更新与安装包检查并发抢跑及版本比较偏差，不再出现刷新完热更新又重复弹出旧安装包下载。\n3. 三端对齐 v1.25.30，安装包直接内置通用 WebDAV 云备份与恢复、原生下载原子写入保护、UI 模板手动改变量与独立 API 等全部更新。"
+  "date": "2026-12-08",
+  "apkName": "MyRP-v1.25.35.apk",
+  "apkUrl": "https://cg.chenyifei.xyz/myrp/MyRP-v1.25.35.apk",
+  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.35/MyRP-v1.25.35.apk",
+  "sha256": "19fdde51c275811e11888dbd82204d7158a71a5121830d313cac12b7a2b31876",
+  "size": 5838106,
+  "notes": "1. 新增「原生增量安全保险箱」：独立于浏览器内核存储，按条目压缩并原子写入聊天、角色卡、小说与墨匠工程；读库异常或主库被意外清空时自动锁死防误覆盖并支持一键无损恢复（安卓端需安装本新包生效）。\n2. 取消所有反馈入口「必须先授权灯塔」的限制：所有人都能直接提交 BUG 与建议并查看进度。\n3. 完整包含 v1.25.34 流式三合一防爆备份、墨匠同步保留状态栏数值、纯文本导出与卡片防裁切修复。"
 }
