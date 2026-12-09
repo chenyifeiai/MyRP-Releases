@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T15:12:54Z",
+  "updatedAt": "2026-12-09T05:10:17Z",
   "web": {
-    "version": "1.25.38",
+    "version": "1.25.39",
     "minAppVersionCode": 82,
     "maxAppVersionCode": 0,
-    "zipName": "MyRP-web-v1.25.38.zip",
-    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.38.zip",
-    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.38/MyRP-web-v1.25.38.zip",
-    "sha256": "266471eed8afc0a6a22dc60a9959969ee0a642f055b7e3b6518e994ca9b5dca1",
-    "size": 2800560,
-    "notes": "v1.25.38：新增 WebDAV 网盘分类勾选与按条增量云同步（角色按单卡独立文件、双端冲突弹窗处理）；新增外接语音朗读（BYO TTS 接口，支持 OpenAI 兼容、自定义 POST/GET 模板及设备自带免费朗读、角色专属音色与语速）。",
-    "date": "2026-12-08",
-    "updatedAt": "2026-12-08T15:12:54Z"
+    "zipName": "MyRP-web-v1.25.39.zip",
+    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.39.zip",
+    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.39/MyRP-web-v1.25.39.zip",
+    "sha256": "6d88b466a17efe99a8fce2f2faf3d5191aac6204d4c67d857dd6a674cb766175",
+    "size": 2804051,
+    "notes": "v1.25.39：修复无编号老卡世界书新增与去重死循环撞车、精简自动修复返回与存档体积、提前大窗口上下文压缩、并支持 400 输入超限自动深度压缩重连。",
+    "date": "2026-12-09",
+    "updatedAt": "2026-12-09T05:10:17Z"
   }
 }
