@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T05:10:17Z",
+  "updatedAt": "2026-12-11T07:47:42Z",
   "web": {
-    "version": "1.25.39",
+    "version": "1.25.41",
     "minAppVersionCode": 82,
     "maxAppVersionCode": 0,
-    "zipName": "MyRP-web-v1.25.39.zip",
-    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.39.zip",
-    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.39/MyRP-web-v1.25.39.zip",
-    "sha256": "6d88b466a17efe99a8fce2f2faf3d5191aac6204d4c67d857dd6a674cb766175",
-    "size": 2804051,
-    "notes": "v1.25.39：修复无编号老卡世界书新增与去重死循环撞车、精简自动修复返回与存档体积、提前大窗口上下文压缩、并支持 400 输入超限自动深度压缩重连。",
-    "date": "2026-12-09",
-    "updatedAt": "2026-12-09T05:10:17Z"
+    "zipName": "MyRP-web-v1.25.41.zip",
+    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.41.zip",
+    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.41/MyRP-web-v1.25.41.zip",
+    "sha256": "d7c0f2e6b5febbce24e7a5f50d05e4b7dd743119aaba2b051d93e0f1a56c30ad",
+    "size": 2813138,
+    "notes": "v1.25.41：修复手机端消息操作栏与内置墨匠工具栏重叠；新增桌面端三档正文字宽、生图固定种子与「画这段」自定义提词；外接语音支持 Fish Audio、MiMo 对话音频、模型/音色拉取与划选「念这段」；支持原卡快照清理、本地反代免 Key 及变量模型手填。",
+    "date": "2026-12-11",
+    "updatedAt": "2026-12-11T07:47:42Z"
   }
 }
