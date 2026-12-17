@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T07:13:47Z",
+  "updatedAt": "2026-12-17T07:41:17Z",
   "web": {
-    "version": "1.25.74",
+    "version": "1.25.75",
     "minAppVersionCode": 82,
     "maxAppVersionCode": 0,
-    "zipName": "MyRP-web-v1.25.74.zip",
-    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.74.zip",
-    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.74/MyRP-web-v1.25.74.zip",
-    "sha256": "c63ac36be9b5b4f5e865865f6d5c87d96e843b7645cdd32e21b46f742290afba",
-    "size": 3007074,
-    "notes": "根治安卓启动反复恢复循环与外壳熔断自救，新增网页/苹果端独立防灾副本与总结记忆护盾",
+    "zipName": "MyRP-web-v1.25.75.zip",
+    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.75.zip",
+    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.75/MyRP-web-v1.25.75.zip",
+    "sha256": "b8521fd9a7e2827f2f982a9868e4aadf00f0d2cee15191c5d9ae00ec8ee94a37",
+    "size": 3008720,
+    "notes": "首版苹果未签名端上线，修复电脑端保险箱恢复误弹窗与自动升级未重启，优化安卓小窗卡片拖选复制与底部裁切",
     "date": "2026-12-17",
-    "updatedAt": "2026-12-17T07:13:47Z"
+    "updatedAt": "2026-12-17T07:41:17Z"
   }
 }

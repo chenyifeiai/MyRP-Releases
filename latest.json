@@ -1,12 +1,12 @@
 {
-  "version": "1.25.74",
-  "versionCode": 89,
-  "minShellVersionCode": 89,
+  "version": "1.25.75",
+  "versionCode": 90,
+  "minShellVersionCode": 90,
   "date": "2026-12-17",
-  "apkName": "MyRP-v1.25.74.apk",
-  "apkUrl": "https://cg.chenyifei.xyz/myrp/MyRP-v1.25.74.apk",
-  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.74/MyRP-v1.25.74.apk",
-  "sha256": "e5b2b789d0d9aa4446d492d0d059b5b719483a3e5c4baf35fc53d95bfa41aa0f",
-  "size": 6097373,
-  "notes": "1. 根治安卓启动白屏「页面进程已自动恢复」死循环：启动初始化跳过未改动的大体量世界书重存，并将大数据改为逐项顺序单事务写入、缓存保险箱状态、延后图库初扫，推迟热更新正常确认时机。\n2. 安卓外壳新增频繁崩溃自救熔断：连续重启自动强制回退异常热更新并后台自查修复补丁，多次崩溃立即熔断弹窗提示并完整保留玩家存档、聊天记录与记忆。\n3. 同步纳入纯网页/苹果端独立防灾副本库与总结记忆非主动清空保护，发版前强制通过五项存档存活校验。"
+  "apkName": "MyRP-v1.25.75.apk",
+  "apkUrl": "https://cg.chenyifei.xyz/myrp/MyRP-v1.25.75.apk",
+  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.75/MyRP-v1.25.75.apk",
+  "sha256": "1a6e637be6f669425c035e4cab35e28c69f6916206cde9bc453aa6feabeee495",
+  "size": 6099317,
+  "notes": "1. 修复电脑端无默认存档且仅配好模型接口时，保险箱恢复窗口被反复触发的误判问题。\n2. 修复电脑端检测到新版本下载完成并退出后未自动重启生效的问题，并补齐更新过程日志追踪。\n3. 修复安卓小窗/分屏模式下角色卡内文字无法拖动选中复制与高度被过早裁切的问题，同时兼容系统原生分屏密度切换。\n4. 首版苹果端（未签名包）上线：支持原生本地数据保险箱防系统清理、内置高速直连转发、热更新防崩溃熔断、本地图库保存与文件导出，另附可选后台语音保活开关。"
 }

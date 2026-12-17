@@ -1,0 +1,14 @@
+{
+  "version": "1.25.75",
+  "versionCode": 90,
+  "minShellVersionCode": 90,
+  "date": "2026-12-17",
+  "ipaName": "MyRP-iOS-v1.25.75-unsigned.ipa",
+  "ipaUrl": "https://cg.chenyifei.xyz/myrp/MyRP-iOS-v1.25.75-unsigned.ipa",
+  "apkName": "MyRP-iOS-v1.25.75-unsigned.ipa",
+  "apkUrl": "https://cg.chenyifei.xyz/myrp/MyRP-iOS-v1.25.75-unsigned.ipa",
+  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.75/MyRP-iOS-v1.25.75-unsigned.ipa",
+  "sha256": "319b2cff6648b0932933f40e575d3e97cd903337795559a211b5b83f19c40d0e",
+  "size": 4567850,
+  "notes": "首版 MyRP 苹果客户端（未签名安装包，需自行个人证书签名或巨魔安装）：\n1. 接入原生本地数据保险箱与网页防灾副本双保险，避开苹果浏览器七天闲置自动清理数据的限制。\n2. 支持原生直连请求、系统语音朗读、本地图片保存相册、导入导出直通系统“文件”目录。\n3. 内置默认约三十秒切后台延续与可选后台静音混音保活开关（可在工具箱按需开启）。"
+}

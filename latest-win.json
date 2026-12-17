@@ -1,12 +1,12 @@
 {
-  "version": "1.25.74",
-  "versionCode": 89,
-  "minShellVersionCode": 89,
+  "version": "1.25.75",
+  "versionCode": 90,
+  "minShellVersionCode": 90,
   "date": "2026-12-17",
-  "winName": "MyRP-Win-v1.25.74-portable.zip",
-  "winUrl": "https://cg.chenyifei.xyz/myrp/MyRP-Win-v1.25.74-portable.zip",
-  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.74/MyRP-Win-v1.25.74-portable.zip",
-  "sha256": "fbb5b66737dcf16c0e3013683468fd91b40d36fe60163d88804fb7d6625d1b66",
-  "size": 141214599,
-  "notes": "Windows 电脑免装版升级至 v1.25.74（自动保留便携数据目录）：\n1. 同步削平启动期大数据写入与图库首扫峰值，并接入发版前五项存档生死线自动门禁。\n2. 补齐总结记忆空写拦截护盾与网页/桌面独立防灾副本机制。\n3. 保留 Electron 37+ 兼容保护、最小化防白屏、小窗划选复制、预设分组快切与下载记录直开。"
+  "winName": "MyRP-Win-v1.25.75-portable.zip",
+  "winUrl": "https://cg.chenyifei.xyz/myrp/MyRP-Win-v1.25.75-portable.zip",
+  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.75/MyRP-Win-v1.25.75-portable.zip",
+  "sha256": "d20a67b93adbf70da0dd163194488a9f72030df2a99266140b7830e90bb21ac9",
+  "size": 141216718,
+  "notes": "Windows 电脑免装版升级至 v1.25.75（自动保留便携数据目录）：\n1. 修复升级包下载完成退出软件后未能正常拉起新版本重启的问题，并补充安装脚本容错与进程清理。\n2. 修复仅配置好接口而尚未新建角色时反复弹出保险箱恢复提示的误判。\n3. 同步安卓小窗/分屏文字拖选修复及首版苹果端配套工具适配。"
 }
