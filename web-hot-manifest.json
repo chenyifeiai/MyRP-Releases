@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T17:49:55Z",
+  "updatedAt": "2026-12-17T07:13:47Z",
   "web": {
-    "version": "1.25.43",
+    "version": "1.25.74",
     "minAppVersionCode": 82,
     "maxAppVersionCode": 0,
-    "zipName": "MyRP-web-v1.25.43.zip",
-    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.43.zip",
-    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.43/MyRP-web-v1.25.43.zip",
-    "sha256": "78df948b170c7595a773647ddf2608877bd42fbda03e14f7ca2e798b66637689",
-    "size": 2824767,
-    "notes": "v1.25.43：修复舞台互动卡片高度塌陷、修复苹果与网页端固定生图重开重画、修复副驾定稿合并残留与分镜窜入变量面板；新增相册单张加锁防删锁、生图智能视角，以及墨匠多套文字/生图接口槽位、技能导出与防爆上下文聊天记录分析。",
-    "date": "2026-12-12",
-    "updatedAt": "2026-12-11T17:49:55Z"
+    "zipName": "MyRP-web-v1.25.74.zip",
+    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.74.zip",
+    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.74/MyRP-web-v1.25.74.zip",
+    "sha256": "c63ac36be9b5b4f5e865865f6d5c87d96e843b7645cdd32e21b46f742290afba",
+    "size": 3007074,
+    "notes": "根治安卓启动反复恢复循环与外壳熔断自救，新增网页/苹果端独立防灾副本与总结记忆护盾",
+    "date": "2026-12-17",
+    "updatedAt": "2026-12-17T07:13:47Z"
   }
 }

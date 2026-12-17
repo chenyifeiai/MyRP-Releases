@@ -1,11 +1,12 @@
 {
-  "version": "1.25.17",
-  "versionCode": 82,
-  "minShellVersionCode": 82,
-  "date": "2026-12-04",
-  "winName": "MyRP-Win-v1.25.17-portable.zip",
-  "winUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.17/MyRP-Win-v1.25.17-portable.zip",
-  "sha256": "2594dcc3164da95d945cef9d5ef1a7b1e9707f3e88d92bbac86882021fa1ca9c",
-  "size": 121131508,
-  "notes": "Windows 电脑免装版升级至 v1.25.17（自动保留便携 data 目录与聊天数据）：\n1. 支持应用内一键原地自动覆盖升级并重启（无需再手动解压替换）；\n2. 新增与手机端同步的整包界面静默热更新通道（约 2.3 MB 后台秒下），附带崩溃自动回退与一键恢复内置原版；\n3. 同步修复内置墨匠试玩握手卡顿。"
+  "version": "1.25.74",
+  "versionCode": 89,
+  "minShellVersionCode": 89,
+  "date": "2026-12-17",
+  "winName": "MyRP-Win-v1.25.74-portable.zip",
+  "winUrl": "https://cg.chenyifei.xyz/myrp/MyRP-Win-v1.25.74-portable.zip",
+  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.74/MyRP-Win-v1.25.74-portable.zip",
+  "sha256": "fbb5b66737dcf16c0e3013683468fd91b40d36fe60163d88804fb7d6625d1b66",
+  "size": 141214599,
+  "notes": "Windows 电脑免装版升级至 v1.25.74（自动保留便携数据目录）：\n1. 同步削平启动期大数据写入与图库首扫峰值，并接入发版前五项存档生死线自动门禁。\n2. 补齐总结记忆空写拦截护盾与网页/桌面独立防灾副本机制。\n3. 保留 Electron 37+ 兼容保护、最小化防白屏、小窗划选复制、预设分组快切与下载记录直开。"
 }
