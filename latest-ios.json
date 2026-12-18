@@ -1,14 +1,14 @@
 {
-  "version": "1.25.75",
-  "versionCode": 90,
-  "minShellVersionCode": 90,
-  "date": "2026-12-17",
-  "ipaName": "MyRP-iOS-v1.25.75-unsigned.ipa",
-  "ipaUrl": "https://cg.chenyifei.xyz/myrp/MyRP-iOS-v1.25.75-unsigned.ipa",
-  "apkName": "MyRP-iOS-v1.25.75-unsigned.ipa",
-  "apkUrl": "https://cg.chenyifei.xyz/myrp/MyRP-iOS-v1.25.75-unsigned.ipa",
-  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.75/MyRP-iOS-v1.25.75-unsigned.ipa",
-  "sha256": "319b2cff6648b0932933f40e575d3e97cd903337795559a211b5b83f19c40d0e",
-  "size": 4567850,
-  "notes": "首版 MyRP 苹果客户端（未签名安装包，需自行个人证书签名或巨魔安装）：\n1. 接入原生本地数据保险箱与网页防灾副本双保险，避开苹果浏览器七天闲置自动清理数据的限制。\n2. 支持原生直连请求、系统语音朗读、本地图片保存相册、导入导出直通系统“文件”目录。\n3. 内置默认约三十秒切后台延续与可选后台静音混音保活开关（可在工具箱按需开启）。"
+  "version": "1.25.83",
+  "versionCode": 92,
+  "minShellVersionCode": 92,
+  "date": "2026-12-18",
+  "ipaName": "MyRP-iOS-v1.25.83-unsigned.ipa",
+  "ipaUrl": "https://cg.chenyifei.xyz/myrp/MyRP-iOS-v1.25.83-unsigned.ipa",
+  "apkName": "MyRP-iOS-v1.25.83-unsigned.ipa",
+  "apkUrl": "https://cg.chenyifei.xyz/myrp/MyRP-iOS-v1.25.83-unsigned.ipa",
+  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.83/MyRP-iOS-v1.25.83-unsigned.ipa",
+  "sha256": "cf753376715e9a209861d2125f85c010d94472b180a3efa86cb8b6e8da502b3a",
+  "size": 4600044,
+  "notes": "MyRP 苹果客户端升级至 v1.25.83（未签名安装包，需自行个人证书签名或巨魔安装）：\n1. 后台保活增强：默认开启生成/生图期间静音混音保活并防止 30 秒系统到期误停，切后台期间安全缓存回调并在回到前台时分批补齐，完成后发送本地提醒。\n2. 同步优化角色卡管理页流畅度，并在小说工坊新增故事分叉路线功能。"
 }
