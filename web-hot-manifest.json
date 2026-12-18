@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T08:34:42Z",
+  "updatedAt": "2026-12-18T08:38:56Z",
   "web": {
-    "version": "1.25.80",
+    "version": "1.25.81",
     "minAppVersionCode": 82,
     "maxAppVersionCode": 0,
-    "zipName": "MyRP-web-v1.25.80.zip",
-    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.80.zip",
-    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.80/MyRP-web-v1.25.80.zip",
-    "sha256": "983fed22a4085e79d248015d0abff1bac4a88d19b48e54779d010f5489e06fcb",
-    "size": 3017786,
-    "notes": "修复正则界面卡插图卡死等待生成、修复对话字号与卡片缩放滑块冲突、修复首次自动生图黑图与提示词编码问题",
+    "zipName": "MyRP-web-v1.25.81.zip",
+    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.81.zip",
+    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.81/MyRP-web-v1.25.81.zip",
+    "sha256": "e52ffd9a319eafbf4f194ddafcdc190f4ab0e9765154483e7dea4ce8120ee714",
+    "size": 3020255,
+    "notes": "内置墨匠升级（1.24.4-myrp）：解决45步无限重读死循环，支持批量读取世界书与多字段，修复标签与卡片基本信息编辑区同步",
     "date": "2026-12-18",
-    "updatedAt": "2026-12-18T08:34:42Z"
+    "updatedAt": "2026-12-18T08:38:56Z"
   }
 }
