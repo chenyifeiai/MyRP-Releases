@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T09:29:59Z",
+  "updatedAt": "2026-12-18T10:29:07Z",
   "web": {
-    "version": "1.25.83",
+    "version": "1.25.84",
     "minAppVersionCode": 82,
     "maxAppVersionCode": 0,
-    "zipName": "MyRP-web-v1.25.83.zip",
-    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.83.zip",
-    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.83/MyRP-web-v1.25.83.zip",
-    "sha256": "57caf9adbac0e349b06e669f7ccaee2ea6419e26e3ef86d3561a8f92a398c9ff",
-    "size": 3028906,
-    "notes": "修复角色卡管理卡顿，小说工坊新增故事分叉路线，同步优化苹果客户端后台保活",
+    "zipName": "MyRP-web-v1.25.84.zip",
+    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.84.zip",
+    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.84/MyRP-web-v1.25.84.zip",
+    "sha256": "36e018e8d255e2ec7087996e04b155b1c6bd58923c9b4b82074863146b6da093",
+    "size": 3030694,
+    "notes": "新增简易模式/完整模式一键切换，保留全部底层能力的同时还原清爽原版界面",
     "date": "2026-12-18",
-    "updatedAt": "2026-12-18T09:29:59Z"
+    "updatedAt": "2026-12-18T10:29:07Z"
   }
 }
