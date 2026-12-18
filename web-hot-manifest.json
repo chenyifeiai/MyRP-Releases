@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T12:46:50Z",
+  "updatedAt": "2026-12-18T17:44:24Z",
   "web": {
-    "version": "1.25.87",
+    "version": "1.25.88",
     "minAppVersionCode": 82,
     "maxAppVersionCode": 0,
-    "zipName": "MyRP-web-v1.25.87.zip",
-    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.87.zip",
-    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.87/MyRP-web-v1.25.87.zip",
-    "sha256": "3eae651a95ed389455adfd39609a378d29ba50561e23708bc5891851aad0a6d6",
-    "size": 3033987,
-    "notes": "消除改过开场白重复发送、防总结记忆误全量扫旧楼、提示外接写词复用主模型、小说摘要加开关与仅评当前书，并在上下文查看器新增只读缓存命中条",
-    "date": "2026-12-18",
-    "updatedAt": "2026-12-18T12:46:50Z"
+    "zipName": "MyRP-web-v1.25.88.zip",
+    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.88.zip",
+    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.88/MyRP-web-v1.25.88.zip",
+    "sha256": "535d98a9129adfd58d18fbbf6a35c5456d8001351bdd2f6c2277f2a273c6b322",
+    "size": 3039900,
+    "notes": "打通墨匠无损热更新，修复主站迁移闪退、进度回退、生图重复页、电脑导出卡0%及发消息防卡0秒",
+    "date": "2026-12-19",
+    "updatedAt": "2026-12-18T17:44:24Z"
   }
 }
