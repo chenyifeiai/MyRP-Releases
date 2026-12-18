@@ -1,12 +1,12 @@
 {
-  "version": "1.25.75",
-  "versionCode": 90,
-  "minShellVersionCode": 90,
-  "date": "2026-12-17",
-  "apkName": "MyRP-v1.25.75.apk",
-  "apkUrl": "https://cg.chenyifei.xyz/myrp/MyRP-v1.25.75.apk",
-  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.75/MyRP-v1.25.75.apk",
-  "sha256": "1a6e637be6f669425c035e4cab35e28c69f6916206cde9bc453aa6feabeee495",
-  "size": 6099317,
-  "notes": "1. 修复电脑端无默认存档且仅配好模型接口时，保险箱恢复窗口被反复触发的误判问题。\n2. 修复电脑端检测到新版本下载完成并退出后未自动重启生效的问题，并补齐更新过程日志追踪。\n3. 修复安卓小窗/分屏模式下角色卡内文字无法拖动选中复制与高度被过早裁切的问题，同时兼容系统原生分屏密度切换。\n4. 首版苹果端（未签名包）上线：支持原生本地数据保险箱防系统清理、内置高速直连转发、热更新防崩溃熔断、本地图库保存与文件导出，另附可选后台语音保活开关。"
+  "version": "1.25.85",
+  "versionCode": 93,
+  "minShellVersionCode": 93,
+  "date": "2026-12-18",
+  "apkName": "MyRP-v1.25.85.apk",
+  "apkUrl": "https://cg.chenyifei.xyz/myrp/MyRP-v1.25.85.apk",
+  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.85/MyRP-v1.25.85.apk",
+  "sha256": "654a1008cf9d6603e93986cfa05935a095365d8762039cf0247b1b859c1f2bf3",
+  "size": 6123673,
+  "notes": "MyRP 安卓客户端升级至 v1.25.85：\n1. 修复启动读档期间部分设置监听器抢先写库导致全局世界书消失、工具与自动生图重进自关的问题。\n2. 修复对话字号修改在带美化边框、换行或折叠面板的正文上不生效的问题。\n3. 大幅压低主站密钥迁移内存峰值（自动压缩大头像、移除写后整表重读与头像常驻锁定）。\n4. 修复旧底壳热更新回退死锁：区分系统内存回收与代码异常，启用热更新时新建干净页面进程，不再误判频繁重启并拉黑新版。"
 }
