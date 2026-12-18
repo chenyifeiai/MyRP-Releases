@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T08:38:56Z",
+  "updatedAt": "2026-12-18T08:53:40Z",
   "web": {
-    "version": "1.25.81",
+    "version": "1.25.82",
     "minAppVersionCode": 82,
     "maxAppVersionCode": 0,
-    "zipName": "MyRP-web-v1.25.81.zip",
-    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.81.zip",
-    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.81/MyRP-web-v1.25.81.zip",
-    "sha256": "e52ffd9a319eafbf4f194ddafcdc190f4ab0e9765154483e7dea4ce8120ee714",
-    "size": 3020255,
-    "notes": "内置墨匠升级（1.24.4-myrp）：解决45步无限重读死循环，支持批量读取世界书与多字段，修复标签与卡片基本信息编辑区同步",
+    "zipName": "MyRP-web-v1.25.82.zip",
+    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.82.zip",
+    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.82/MyRP-web-v1.25.82.zip",
+    "sha256": "3e5184f909d943e86622712b9392335eb97f5a0575b6eb226b31d6e1a766f025",
+    "size": 3022840,
+    "notes": "新增生成后可选不自动跳底（#242）、外接写词生图失败单独重试（#221）、苹果端第三方输入法兼容（#215）与墨匠桌面端并排分栏（#120）",
     "date": "2026-12-18",
-    "updatedAt": "2026-12-18T08:38:56Z"
+    "updatedAt": "2026-12-18T08:53:40Z"
   }
 }
