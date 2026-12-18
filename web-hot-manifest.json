@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T07:41:17Z",
+  "updatedAt": "2026-12-18T08:04:41Z",
   "web": {
-    "version": "1.25.75",
+    "version": "1.25.79",
     "minAppVersionCode": 82,
     "maxAppVersionCode": 0,
-    "zipName": "MyRP-web-v1.25.75.zip",
-    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.75.zip",
-    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.75/MyRP-web-v1.25.75.zip",
-    "sha256": "b8521fd9a7e2827f2f982a9868e4aadf00f0d2cee15191c5d9ae00ec8ee94a37",
-    "size": 3008720,
-    "notes": "首版苹果未签名端上线，修复电脑端保险箱恢复误弹窗与自动升级未重启，优化安卓小窗卡片拖选复制与底部裁切",
-    "date": "2026-12-17",
-    "updatedAt": "2026-12-17T07:41:17Z"
+    "zipName": "MyRP-web-v1.25.79.zip",
+    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.79.zip",
+    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.79/MyRP-web-v1.25.79.zip",
+    "sha256": "ae3300bf2375ca1e0d002428f2e8011d8360f1ba289d896dd5c38e52f523e490",
+    "size": 3014834,
+    "notes": "消除安全保险箱卡顿与浏览器双库爆内存，修复全局世界书/工具开关/最新对话丢失，修复主站密钥迁移崩端与旧电脑壳重复弹窗",
+    "date": "2026-12-18",
+    "updatedAt": "2026-12-18T08:04:41Z"
   }
 }
