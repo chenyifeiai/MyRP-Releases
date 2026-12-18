@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T08:04:41Z",
+  "updatedAt": "2026-12-18T08:34:42Z",
   "web": {
-    "version": "1.25.79",
+    "version": "1.25.80",
     "minAppVersionCode": 82,
     "maxAppVersionCode": 0,
-    "zipName": "MyRP-web-v1.25.79.zip",
-    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.79.zip",
-    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.79/MyRP-web-v1.25.79.zip",
-    "sha256": "ae3300bf2375ca1e0d002428f2e8011d8360f1ba289d896dd5c38e52f523e490",
-    "size": 3014834,
-    "notes": "消除安全保险箱卡顿与浏览器双库爆内存，修复全局世界书/工具开关/最新对话丢失，修复主站密钥迁移崩端与旧电脑壳重复弹窗",
+    "zipName": "MyRP-web-v1.25.80.zip",
+    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.80.zip",
+    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.80/MyRP-web-v1.25.80.zip",
+    "sha256": "983fed22a4085e79d248015d0abff1bac4a88d19b48e54779d010f5489e06fcb",
+    "size": 3017786,
+    "notes": "修复正则界面卡插图卡死等待生成、修复对话字号与卡片缩放滑块冲突、修复首次自动生图黑图与提示词编码问题",
     "date": "2026-12-18",
-    "updatedAt": "2026-12-18T08:04:41Z"
+    "updatedAt": "2026-12-18T08:34:42Z"
   }
 }
