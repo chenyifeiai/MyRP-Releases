@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T10:57:31Z",
+  "updatedAt": "2026-12-18T11:14:18Z",
   "web": {
-    "version": "1.25.85",
+    "version": "1.25.86",
     "minAppVersionCode": 82,
     "maxAppVersionCode": 0,
-    "zipName": "MyRP-web-v1.25.85.zip",
-    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.85.zip",
-    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.85/MyRP-web-v1.25.85.zip",
-    "sha256": "36711211d3ecdc2f56b33ac1dadec9a2afc3cf4744488317c9cb891006d50437",
-    "size": 3032161,
-    "notes": "根治全局世界书与工具重进重置，修复对话字号无效，优化主站迁移内存并修复安卓热更新回退锁定",
+    "zipName": "MyRP-web-v1.25.86.zip",
+    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.86.zip",
+    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.86/MyRP-web-v1.25.86.zip",
+    "sha256": "d76b9c07f6d78fd96caee466c965971135f4ee140a36060b0f30b1b0734a3ccd",
+    "size": 3032158,
+    "notes": "修复短台词气泡与带装饰图标对话框不跟随对话字号调节的问题",
     "date": "2026-12-18",
-    "updatedAt": "2026-12-18T10:57:31Z"
+    "updatedAt": "2026-12-18T11:14:18Z"
   }
 }
