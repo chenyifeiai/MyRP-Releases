@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T08:53:40Z",
+  "updatedAt": "2026-12-18T09:29:59Z",
   "web": {
-    "version": "1.25.82",
+    "version": "1.25.83",
     "minAppVersionCode": 82,
     "maxAppVersionCode": 0,
-    "zipName": "MyRP-web-v1.25.82.zip",
-    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.82.zip",
-    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.82/MyRP-web-v1.25.82.zip",
-    "sha256": "3e5184f909d943e86622712b9392335eb97f5a0575b6eb226b31d6e1a766f025",
-    "size": 3022840,
-    "notes": "新增生成后可选不自动跳底（#242）、外接写词生图失败单独重试（#221）、苹果端第三方输入法兼容（#215）与墨匠桌面端并排分栏（#120）",
+    "zipName": "MyRP-web-v1.25.83.zip",
+    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.83.zip",
+    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.83/MyRP-web-v1.25.83.zip",
+    "sha256": "57caf9adbac0e349b06e669f7ccaee2ea6419e26e3ef86d3561a8f92a398c9ff",
+    "size": 3028906,
+    "notes": "修复角色卡管理卡顿，小说工坊新增故事分叉路线，同步优化苹果客户端后台保活",
     "date": "2026-12-18",
-    "updatedAt": "2026-12-18T08:53:40Z"
+    "updatedAt": "2026-12-18T09:29:59Z"
   }
 }
