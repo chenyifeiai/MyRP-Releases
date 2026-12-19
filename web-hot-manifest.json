@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T05:10:08Z",
+  "updatedAt": "2026-12-19T09:18:24Z",
   "web": {
-    "version": "1.25.92",
+    "version": "1.25.93",
     "minAppVersionCode": 82,
     "maxAppVersionCode": 0,
-    "zipName": "MyRP-web-v1.25.92.zip",
-    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.92.zip",
-    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.92/MyRP-web-v1.25.92.zip",
-    "sha256": "09a5f0dc49184219ac33245645cca1040788c17963a21e4a351493477a7d9205",
-    "size": 3144216,
-    "notes": "角色卡管理页新增「最近游玩」排序开关",
+    "zipName": "MyRP-web-v1.25.93.zip",
+    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.93.zip",
+    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.93/MyRP-web-v1.25.93.zip",
+    "sha256": "323c8c8fbc92067920c0d69e625873b38f802fc51b963a74b08ff8087bfd19ff",
+    "size": 3215684,
+    "notes": "MyRP 娘「小星」正式上线：贴边悬浮入口升级（支持三档切换：小星/极简时钟/已隐藏，简易模式自动隐藏）；随身助手新增「星星发卡」动画按需点播（不占热更体积、关闭释放内存）；更新公告与边玩边改副驾头像联动。",
     "date": "2026-12-19",
-    "updatedAt": "2026-12-19T05:10:08Z"
+    "updatedAt": "2026-12-19T09:18:24Z"
   }
 }
