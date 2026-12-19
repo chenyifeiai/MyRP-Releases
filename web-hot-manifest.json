@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T09:18:24Z",
+  "updatedAt": "2026-12-19T14:54:06Z",
   "web": {
-    "version": "1.25.93",
+    "version": "1.25.95",
     "minAppVersionCode": 82,
     "maxAppVersionCode": 0,
-    "zipName": "MyRP-web-v1.25.93.zip",
-    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.93.zip",
-    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.93/MyRP-web-v1.25.93.zip",
-    "sha256": "323c8c8fbc92067920c0d69e625873b38f802fc51b963a74b08ff8087bfd19ff",
-    "size": 3215684,
-    "notes": "MyRP 娘「小星」正式上线：贴边悬浮入口升级（支持三档切换：小星/极简时钟/已隐藏，简易模式自动隐藏）；随身助手新增「星星发卡」动画按需点播（不占热更体积、关闭释放内存）；更新公告与边玩边改副驾头像联动。",
+    "zipName": "MyRP-web-v1.25.95.zip",
+    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.95.zip",
+    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.95/MyRP-web-v1.25.95.zip",
+    "sha256": "d69c940bfcffbbd94fd700f8b042b3e440a6b5ea2e5b2bfc347eb8ed57a937af",
+    "size": 3243590,
+    "notes": "聊天插图新增「图生图」二次微调（支持 GPT Image、Seedream 与对话出图三种引擎，原图自动压缩、结果追加新版本保留原图、简易模式自动隐藏）；模型列表拉取兼容火山方舟、智谱及多种返回格式，生图站预设新增方舟 Seedream。",
     "date": "2026-12-19",
-    "updatedAt": "2026-12-19T09:18:24Z"
+    "updatedAt": "2026-12-19T14:54:06Z"
   }
 }
