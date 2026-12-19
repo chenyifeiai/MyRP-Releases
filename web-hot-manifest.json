@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T17:44:24Z",
+  "updatedAt": "2026-12-19T05:10:08Z",
   "web": {
-    "version": "1.25.88",
+    "version": "1.25.92",
     "minAppVersionCode": 82,
     "maxAppVersionCode": 0,
-    "zipName": "MyRP-web-v1.25.88.zip",
-    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.88.zip",
-    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.88/MyRP-web-v1.25.88.zip",
-    "sha256": "535d98a9129adfd58d18fbbf6a35c5456d8001351bdd2f6c2277f2a273c6b322",
-    "size": 3039900,
-    "notes": "打通墨匠无损热更新，修复主站迁移闪退、进度回退、生图重复页、电脑导出卡0%及发消息防卡0秒",
+    "zipName": "MyRP-web-v1.25.92.zip",
+    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.92.zip",
+    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.92/MyRP-web-v1.25.92.zip",
+    "sha256": "09a5f0dc49184219ac33245645cca1040788c17963a21e4a351493477a7d9205",
+    "size": 3144216,
+    "notes": "角色卡管理页新增「最近游玩」排序开关",
     "date": "2026-12-19",
-    "updatedAt": "2026-12-18T17:44:24Z"
+    "updatedAt": "2026-12-19T05:10:08Z"
   }
 }
