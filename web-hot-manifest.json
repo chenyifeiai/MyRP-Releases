@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T14:54:06Z",
+  "updatedAt": "2026-12-20T05:14:02Z",
   "web": {
-    "version": "1.25.95",
+    "version": "1.25.99",
     "minAppVersionCode": 82,
     "maxAppVersionCode": 0,
-    "zipName": "MyRP-web-v1.25.95.zip",
-    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.95.zip",
-    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.95/MyRP-web-v1.25.95.zip",
-    "sha256": "d69c940bfcffbbd94fd700f8b042b3e440a6b5ea2e5b2bfc347eb8ed57a937af",
-    "size": 3243590,
-    "notes": "聊天插图新增「图生图」二次微调（支持 GPT Image、Seedream 与对话出图三种引擎，原图自动压缩、结果追加新版本保留原图、简易模式自动隐藏）；模型列表拉取兼容火山方舟、智谱及多种返回格式，生图站预设新增方舟 Seedream。",
-    "date": "2026-12-19",
-    "updatedAt": "2026-12-19T14:54:06Z"
+    "zipName": "MyRP-web-v1.25.99.zip",
+    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.99.zip",
+    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.99/MyRP-web-v1.25.99.zip",
+    "sha256": "68ab9286df920d38993898b8a69a70ab04b917f3528165e9f124de128165e45d",
+    "size": 3736891,
+    "notes": "集中修复图生图按钮点击无反应（#271）、墨匠侧栏更多工具展开后无法下滑（#270）、无损更新完回跳选择页（#265）、关闭自动滚底发消息仍跳底（#267）、超大聊天写盘前自动精简旧楼层调试快照防膨胀（#263），并同步推送 1.25.96～1.25.98 全部修复（含墨匠悬浮球遮挡 #261）。",
+    "date": "2026-12-20",
+    "updatedAt": "2026-12-20T05:14:02Z"
   }
 }
