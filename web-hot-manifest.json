@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T05:42:33Z",
+  "updatedAt": "2026-12-20T14:57:44Z",
   "web": {
-    "version": "1.26.0",
+    "version": "1.26.6",
     "minAppVersionCode": 82,
     "maxAppVersionCode": 0,
-    "zipName": "MyRP-web-v1.26.0.zip",
-    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.26.0.zip",
-    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.26.0/MyRP-web-v1.26.0.zip",
-    "sha256": "0fff38a9e6cc8c76ab8b099f838a6f41829a0fefa49776a3c2d5eb5926c8f39b",
-    "size": 3743588,
-    "notes": "新增快捷面板最新用量开关（#266）、本地多选批量串行导入（#259）、跑团桌从轻聊通讯录纯只读拉入角色（#269）、墨匠全局规则显性化世界书默认文风并收紧默认精炼约束（#260），以及默认关闭的可选命运检定趣味掷骰（#264）。",
+    "zipName": "MyRP-web-v1.26.6.zip",
+    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.26.6.zip",
+    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.26.6/MyRP-web-v1.26.6.zip",
+    "sha256": "2a8a3dac5c807dda8d2909c08ac5a1adac00361a588612be191d3835821083a1",
+    "size": 3774887,
+    "notes": "墨匠副驾遇到重复失败会及时停下，大任务可接着做；修复切卡时试改串卡、批量写入和定稿弹窗。降低启动补备的内存占用，优化简易模式、小星画廊和长回复显示。",
     "date": "2026-12-20",
-    "updatedAt": "2026-12-20T05:42:33Z"
+    "updatedAt": "2026-12-20T14:57:44Z"
   }
 }
