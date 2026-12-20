@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T05:14:02Z",
+  "updatedAt": "2026-12-20T05:42:33Z",
   "web": {
-    "version": "1.25.99",
+    "version": "1.26.0",
     "minAppVersionCode": 82,
     "maxAppVersionCode": 0,
-    "zipName": "MyRP-web-v1.25.99.zip",
-    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.25.99.zip",
-    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.99/MyRP-web-v1.25.99.zip",
-    "sha256": "68ab9286df920d38993898b8a69a70ab04b917f3528165e9f124de128165e45d",
-    "size": 3736891,
-    "notes": "集中修复图生图按钮点击无反应（#271）、墨匠侧栏更多工具展开后无法下滑（#270）、无损更新完回跳选择页（#265）、关闭自动滚底发消息仍跳底（#267）、超大聊天写盘前自动精简旧楼层调试快照防膨胀（#263），并同步推送 1.25.96～1.25.98 全部修复（含墨匠悬浮球遮挡 #261）。",
+    "zipName": "MyRP-web-v1.26.0.zip",
+    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.26.0.zip",
+    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.26.0/MyRP-web-v1.26.0.zip",
+    "sha256": "0fff38a9e6cc8c76ab8b099f838a6f41829a0fefa49776a3c2d5eb5926c8f39b",
+    "size": 3743588,
+    "notes": "新增快捷面板最新用量开关（#266）、本地多选批量串行导入（#259）、跑团桌从轻聊通讯录纯只读拉入角色（#269）、墨匠全局规则显性化世界书默认文风并收紧默认精炼约束（#260），以及默认关闭的可选命运检定趣味掷骰（#264）。",
     "date": "2026-12-20",
-    "updatedAt": "2026-12-20T05:14:02Z"
+    "updatedAt": "2026-12-20T05:42:33Z"
   }
 }
