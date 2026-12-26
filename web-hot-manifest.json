@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T14:57:44Z",
+  "updatedAt": "2026-12-26T12:51:53Z",
   "web": {
-    "version": "1.26.6",
+    "version": "1.26.35",
     "minAppVersionCode": 82,
     "maxAppVersionCode": 0,
-    "zipName": "MyRP-web-v1.26.6.zip",
-    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.26.6.zip",
-    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.26.6/MyRP-web-v1.26.6.zip",
-    "sha256": "2a8a3dac5c807dda8d2909c08ac5a1adac00361a588612be191d3835821083a1",
-    "size": 3774887,
-    "notes": "墨匠副驾遇到重复失败会及时停下，大任务可接着做；修复切卡时试改串卡、批量写入和定稿弹窗。降低启动补备的内存占用，优化简易模式、小星画廊和长回复显示。",
-    "date": "2026-12-20",
-    "updatedAt": "2026-12-20T14:57:44Z"
+    "zipName": "MyRP-web-v1.26.35.zip",
+    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.26.35.zip",
+    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.26.35/MyRP-web-v1.26.35.zip",
+    "sha256": "001cf538461cd42acfdf8b6fb2d248f9ce60ce68b3f941d23e74c7ed22df4a90",
+    "size": 3546514,
+    "notes": "冷启动静默安全热更新（绝不游玩中途弹刷新或强刷，更新前强制全量落盘并保护缩放/字体/状态栏/皮肤等全部偏好）；修红魔11等安卓高刷屏闪屏、弹窗重影与底部留白；修苹果长对话跳楼黑屏与后台恢复；修全端传图报错刷屏、电脑副驾驶公益与选项点击、本地生图LCM/LoRA/防画师串台及大档流式导出。",
+    "date": "2026-12-26",
+    "updatedAt": "2026-12-26T12:51:53Z"
   }
 }

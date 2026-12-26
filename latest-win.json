@@ -1,12 +1,12 @@
 {
-  "version": "1.25.75",
-  "versionCode": 90,
-  "minShellVersionCode": 90,
-  "date": "2026-12-17",
-  "winName": "MyRP-Win-v1.25.75-portable.zip",
-  "winUrl": "https://cg.chenyifei.xyz/myrp/MyRP-Win-v1.25.75-portable.zip",
-  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.75/MyRP-Win-v1.25.75-portable.zip",
-  "sha256": "d20a67b93adbf70da0dd163194488a9f72030df2a99266140b7830e90bb21ac9",
-  "size": 141216718,
-  "notes": "Windows 电脑免装版升级至 v1.25.75（自动保留便携数据目录）：\n1. 修复升级包下载完成退出软件后未能正常拉起新版本重启的问题，并补充安装脚本容错与进程清理。\n2. 修复仅配置好接口而尚未新建角色时反复弹出保险箱恢复提示的误判。\n3. 同步安卓小窗/分屏文字拖选修复及首版苹果端配套工具适配。"
+  "version": "1.26.35",
+  "versionCode": 96,
+  "minShellVersionCode": 96,
+  "date": "2026-12-26",
+  "winName": "MyRP-Win-v1.26.35-portable.zip",
+  "winUrl": "https://cg.chenyifei.xyz/myrp/MyRP-Win-v1.26.35-portable.zip",
+  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.26.35/MyRP-Win-v1.26.35-portable.zip",
+  "sha256": "a9fdf20d79e5475718bb59bc2eda860954758bc86e2e5b764eceb13ef9e9e08d",
+  "size": 141752081,
+  "notes": "MyRP Windows 电脑免装版升级至 v1.26.35（自动保留原有便携数据目录）：\n1. 修复电脑端墨匠副驾驶公益模型无法使用与登录态双令牌清理，补齐可点击行动选项规范；\n2. 冷启动静默安全热更新，游玩途中绝不弹刷新或强刷，更新前强制全量落盘；\n3. 同步合入全端图片上传修复、大档流式导出、本地生图 LCM/LoRA/防画师串台及界面层级加固（电脑宽屏保留液态玻璃效果）。"
 }

@@ -1,14 +1,14 @@
 {
-  "version": "1.25.83",
-  "versionCode": 92,
-  "minShellVersionCode": 92,
-  "date": "2026-12-18",
-  "ipaName": "MyRP-iOS-v1.25.83-unsigned.ipa",
-  "ipaUrl": "https://cg.chenyifei.xyz/myrp/MyRP-iOS-v1.25.83-unsigned.ipa",
-  "apkName": "MyRP-iOS-v1.25.83-unsigned.ipa",
-  "apkUrl": "https://cg.chenyifei.xyz/myrp/MyRP-iOS-v1.25.83-unsigned.ipa",
-  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.25.83/MyRP-iOS-v1.25.83-unsigned.ipa",
-  "sha256": "cf753376715e9a209861d2125f85c010d94472b180a3efa86cb8b6e8da502b3a",
-  "size": 4600044,
-  "notes": "MyRP 苹果客户端升级至 v1.25.83（未签名安装包，需自行个人证书签名或巨魔安装）：\n1. 后台保活增强：默认开启生成/生图期间静音混音保活并防止 30 秒系统到期误停，切后台期间安全缓存回调并在回到前台时分批补齐，完成后发送本地提醒。\n2. 同步优化角色卡管理页流畅度，并在小说工坊新增故事分叉路线功能。"
+  "version": "1.26.35",
+  "versionCode": 96,
+  "minShellVersionCode": 96,
+  "date": "2026-12-26",
+  "ipaName": "MyRP-iOS-v1.26.35-unsigned.ipa",
+  "ipaUrl": "https://cg.chenyifei.xyz/myrp/MyRP-iOS-v1.26.35-unsigned.ipa",
+  "apkName": "MyRP-iOS-v1.26.35-unsigned.ipa",
+  "apkUrl": "https://cg.chenyifei.xyz/myrp/MyRP-iOS-v1.26.35-unsigned.ipa",
+  "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.26.35/MyRP-iOS-v1.26.35-unsigned.ipa",
+  "sha256": "6dbee5bfc09d29a947995db8768b099b1a030e74f2a42fd5cb90c62f2b874d15",
+  "size": 5120163,
+  "notes": "MyRP 苹果客户端升级至 v1.26.35（未签名包，个人证书签名或巨魔覆盖安装，保留全部数据）：\n1. 长对话跳楼改为真滑动窗口（60 楼往回跳不再黑屏重载），并新增进程回收恢复遮罩与大图流式缩略降采样降低内存压力；\n2. 冷启动静默安全热更新，游玩途中绝不强刷打断，全部界面偏好与存档更新前强制落盘；\n3. 同步包含全端传图修复、大档流式导出、卡片竖滑解禁及本地生图全套修复。"
 }
