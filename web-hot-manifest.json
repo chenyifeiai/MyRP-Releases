@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T02:15:06Z",
+  "updatedAt": "2026-12-30T03:17:21Z",
   "web": {
-    "version": "1.26.44",
+    "version": "1.26.45",
     "minAppVersionCode": 82,
     "maxAppVersionCode": 0,
-    "zipName": "MyRP-web-v1.26.44.zip",
-    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.26.44.zip",
-    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.26.44/MyRP-web-v1.26.44.zip",
-    "sha256": "fe2c0e6758f25c89a312ef8eb3d61de4820147be0fe7dbdf6d07e798a5c3b30b",
-    "size": 3809488,
-    "notes": "墨匠 2.0 工作区、分支恢复、聊天草稿与批注修复",
+    "zipName": "MyRP-web-v1.26.45.zip",
+    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.26.45.zip",
+    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.26.45/MyRP-web-v1.26.45.zip",
+    "sha256": "ee76f851ccd662103aaebd13a1184cb2f890537f00f1f037b5a2a652f10a8acb",
+    "size": 3811886,
+    "notes": "墨匠支持生成中切换工程、AI 回复下分支，修复互动预览，副驾图片可放大。",
     "date": "2026-12-30",
-    "updatedAt": "2026-12-30T02:15:06Z"
+    "updatedAt": "2026-12-30T03:17:21Z"
   }
 }
