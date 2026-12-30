@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T12:51:53Z",
+  "updatedAt": "2026-12-30T02:15:06Z",
   "web": {
-    "version": "1.26.35",
+    "version": "1.26.44",
     "minAppVersionCode": 82,
     "maxAppVersionCode": 0,
-    "zipName": "MyRP-web-v1.26.35.zip",
-    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.26.35.zip",
-    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.26.35/MyRP-web-v1.26.35.zip",
-    "sha256": "001cf538461cd42acfdf8b6fb2d248f9ce60ce68b3f941d23e74c7ed22df4a90",
-    "size": 3546514,
-    "notes": "冷启动静默安全热更新（绝不游玩中途弹刷新或强刷，更新前强制全量落盘并保护缩放/字体/状态栏/皮肤等全部偏好）；修红魔11等安卓高刷屏闪屏、弹窗重影与底部留白；修苹果长对话跳楼黑屏与后台恢复；修全端传图报错刷屏、电脑副驾驶公益与选项点击、本地生图LCM/LoRA/防画师串台及大档流式导出。",
-    "date": "2026-12-26",
-    "updatedAt": "2026-12-26T12:51:53Z"
+    "zipName": "MyRP-web-v1.26.44.zip",
+    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.26.44.zip",
+    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.26.44/MyRP-web-v1.26.44.zip",
+    "sha256": "fe2c0e6758f25c89a312ef8eb3d61de4820147be0fe7dbdf6d07e798a5c3b30b",
+    "size": 3809488,
+    "notes": "墨匠 2.0 工作区、分支恢复、聊天草稿与批注修复",
+    "date": "2026-12-30",
+    "updatedAt": "2026-12-30T02:15:06Z"
   }
 }
