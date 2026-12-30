@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T03:17:21Z",
+  "updatedAt": "2026-12-30T04:59:17Z",
   "web": {
-    "version": "1.26.45",
+    "version": "1.26.46",
     "minAppVersionCode": 82,
     "maxAppVersionCode": 0,
-    "zipName": "MyRP-web-v1.26.45.zip",
-    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.26.45.zip",
-    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.26.45/MyRP-web-v1.26.45.zip",
-    "sha256": "ee76f851ccd662103aaebd13a1184cb2f890537f00f1f037b5a2a652f10a8acb",
-    "size": 3811886,
-    "notes": "墨匠支持生成中切换工程、AI 回复下分支，修复互动预览，副驾图片可放大。",
+    "zipName": "MyRP-web-v1.26.46.zip",
+    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.26.46.zip",
+    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.26.46/MyRP-web-v1.26.46.zip",
+    "sha256": "d965a2cf0948e9cc8d1757a51ac06312e9d8462df29383cce64cca46ae41b22e",
+    "size": 3813044,
+    "notes": "修复暗色模式下角色卡 UI 输入框文字隐身、改卡名误弹墨匠热更新与重复提示，重新生成同一轮自动保留导演小纸条。",
     "date": "2026-12-30",
-    "updatedAt": "2026-12-30T03:17:21Z"
+    "updatedAt": "2026-12-30T04:59:17Z"
   }
 }
