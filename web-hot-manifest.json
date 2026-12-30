@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T04:59:17Z",
+  "updatedAt": "2026-12-30T07:42:38Z",
   "web": {
-    "version": "1.26.46",
+    "version": "1.26.47",
     "minAppVersionCode": 82,
     "maxAppVersionCode": 0,
-    "zipName": "MyRP-web-v1.26.46.zip",
-    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.26.46.zip",
-    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.26.46/MyRP-web-v1.26.46.zip",
-    "sha256": "d965a2cf0948e9cc8d1757a51ac06312e9d8462df29383cce64cca46ae41b22e",
-    "size": 3813044,
-    "notes": "修复暗色模式下角色卡 UI 输入框文字隐身、改卡名误弹墨匠热更新与重复提示，重新生成同一轮自动保留导演小纸条。",
+    "zipName": "MyRP-web-v1.26.47.zip",
+    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.26.47.zip",
+    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.26.47/MyRP-web-v1.26.47.zip",
+    "sha256": "c99f67ad1e77e89d6d02dc6a7ce61a26d7cd1948a6b38fa547155b61735fb5c7",
+    "size": 3819442,
+    "notes": "墨匠修复世界书新增误锁，暂停后不自动续写，支持取消任务、预览作品；副驾修复写入工具误报和试改摘要。",
     "date": "2026-12-30",
-    "updatedAt": "2026-12-30T04:59:17Z"
+    "updatedAt": "2026-12-30T07:42:38Z"
   }
 }
