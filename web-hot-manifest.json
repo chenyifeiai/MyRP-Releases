@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T02:37:40Z",
+  "updatedAt": "2026-12-31T17:44:39Z",
   "web": {
-    "version": "1.26.50",
+    "version": "1.26.53",
     "minAppVersionCode": 82,
     "maxAppVersionCode": 0,
-    "zipName": "MyRP-web-v1.26.50.zip",
-    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.26.50.zip",
-    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.26.50/MyRP-web-v1.26.50.zip",
-    "sha256": "91ce95eba34c02d191fa5d11b5c191a6d74455cff6ba52c724eb8c943e00324b",
-    "size": 3832924,
-    "notes": "复杂互动卡样式优化、连续启动异常保护、流式显示与批注优化、剧情分支锁定、快捷滑杆恢复默认、墨匠长文本和世界书任务修复。",
-    "date": "2026-12-31",
-    "updatedAt": "2026-12-31T02:37:40Z"
+    "zipName": "MyRP-web-v1.26.53.zip",
+    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.26.53.zip",
+    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.26.53/MyRP-web-v1.26.53.zip",
+    "sha256": "74fcc891b4a4955f5e34843b1e78ceac09299c0d4626e5a2ecc3a8cc9ff154e6",
+    "size": 3839162,
+    "notes": "超大互动卡内存与缓存优化、样式扫描提速及启动防锁死保护加固，完整保留卡片效果。",
+    "date": "2027-01-01",
+    "updatedAt": "2026-12-31T17:44:39Z"
   }
 }
