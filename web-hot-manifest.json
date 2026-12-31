@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T16:04:45Z",
+  "updatedAt": "2026-12-31T02:37:40Z",
   "web": {
-    "version": "1.26.49",
+    "version": "1.26.50",
     "minAppVersionCode": 82,
     "maxAppVersionCode": 0,
-    "zipName": "MyRP-web-v1.26.49.zip",
-    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.26.49.zip",
-    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.26.49/MyRP-web-v1.26.49.zip",
-    "sha256": "0fc577d7af88e0ed5f45abf75a70db3c9e91a88c70a94a16297da3ee192843aa",
-    "size": 3820812,
-    "notes": "墨匠修复独立请求误续旧任务、工具错派、世界书重新规划和重复改写问题。",
+    "zipName": "MyRP-web-v1.26.50.zip",
+    "zipUrl": "https://cg.chenyifei.xyz/myrp/web-hot/MyRP-web-v1.26.50.zip",
+    "fallbackUrl": "https://github.com/chenyifeiai/MyRP-Releases/releases/download/v1.26.50/MyRP-web-v1.26.50.zip",
+    "sha256": "91ce95eba34c02d191fa5d11b5c191a6d74455cff6ba52c724eb8c943e00324b",
+    "size": 3832924,
+    "notes": "复杂互动卡样式优化、连续启动异常保护、流式显示与批注优化、剧情分支锁定、快捷滑杆恢复默认、墨匠长文本和世界书任务修复。",
     "date": "2026-12-31",
-    "updatedAt": "2026-12-30T16:04:45Z"
+    "updatedAt": "2026-12-31T02:37:40Z"
   }
 }
